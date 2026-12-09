@@ -1,0 +1,946 @@
+ 
+56
+Chapitre 3. Réconcilier santé, consommation et environnement 
+ 
+Atelier n° 2 
+ 
+ 
+ 
+Les préoccupations écologistes se sont longtemps concentrées sur la nécessité de protéger 
+la diversité des espèces, l’équilibre des milieux naturels et la beauté des paysages. Ce n’est 
+que récemment que la question des effets sur la santé humaine de la dégradation de 
+l’environnement est devenue un enjeu majeur des politiques publiques : l’encéphalite 
+spongiforme bovine, la dioxine ou encore l’amiante ont été les moteurs de la prise de 
+conscience des enjeux de la santé environnementale. Les interrogations liées aux organismes 
+génétiquement modifiés, à l’alimentation des élevages destinés à la consommation et à 
+l’introduction de produits chimiques dans l’alimentation quotidienne ont fait naître une 
+exigence nouvelle de sécurité alimentaire et contribuent au débat sur l’impact sanitaire de 
+l’évolution de l’environnement. 
+ 
+ 
+1. La santé environnementale, une préoccupation récente 
+ 
+Selon la définition donnée par l’Organisation mondiale de la santé (OMS), « la santé 
+environnementale englobe les différents aspects de la santé humaine, incluant la qualité de 
+vie, qui sont déterminés par les facteurs physiques, biologiques, sociaux et psychosociaux de 
+l'environnement. Elle concerne également la politique et les pratiques de gestion, de 
+résorption, de contrôle et de prévention des facteurs environnementaux susceptibles d'affecter 
+la santé des générations actuelles et futures » 
+ 
+Depuis dix ans, les efforts portent sur le renforcement des capacités d’expertise en 
+application du principe de séparation de l’évaluation et de la gestion des risques. La loi du 1er 
+juillet 1998 s’est ainsi traduite par la création d’agences publiques chargées de réaliser 
+l’évaluation des risques sanitaires. L’agence française de sécurité sanitaire des aliments 
+(AFSSA, créée le 1er juillet 1998), l’agence française de sécurité sanitaire des produits de 
+santé (AFSSAPS), l’agence française de sécurité sanitaire environnementale (AFSSE) créée 
+le 9 mai 2001 ou encore l’institut national de veille sanitaire (INVS) chargé de l’évaluation 
+des actions de santé publique et le comité national de sécurité sanitaire (CNSS) ainsi que 
+d’autres établissements intervenant dans le domaine de la santé (par exemple l’établissement 
+français du sang) participent de cette problématique.  
+ 
+ 
+1.1 Les facteurs environnementaux jouent un rôle important dans l’évolution 
+des pathologies. 
+ 
+1.1.1 Les pathologies environnementales sont de plus en plus fréquentes. 
+ 
+Entre 1980 et 2000, le nombre annuel de nouveaux cas de cancers a augmenté de 
+63%. Il progresse de 1% par an chez les jeunes de 0 à 14 ans. Exception faite de 
+l’augmentation liée à l’accroissement de la population, on estime que près de six nouveaux 
+cas sur dix sont liés à des facteurs intrinsèques (modes de consommation, facteurs 
+environnementaux, meilleur dépistage des nouveaux cas, etc.). L’estimation des facteurs 
+
+
+ 
+57
+environnementaux fait l’objet de controverses parmi les scientifiques, dans la mesure où 3% 
+seulement des substances de notre environnement ont fait l’objet d’analyses spécifiques. 
+Cependant, les scientifiques européens s’accordent généralement pour établir le poids des 
+facteurs environnementaux dans une fourchette comprise entre 7% et 20%.  
+ 
+Les effets de la pollution atmosphérique sont, eux aussi, nettement perceptibles. 
+Aujourd’hui, 10 à 20% des Français souffrent d’allergie et les cas d’asthme ont été 
+multipliés par deux en 20 ans. On estime que les pollutions atmosphériques seraient 
+responsables chaque année de 30 000 décès prématurés.  
+ 
+A cela s’ajoutent les risques du réchauffement climatique. En août 2003, la France a 
+enregistré 15 000 décès liés à la canicule. Cette surmortalité est intervenue en présence d’une 
+élévation moyenne des températures normales à cette époque de deux degrés, alors qu’on 
+évalue les conséquences des émissions de gaz à effet de serre au minimum à une 
+augmentation de 1,5 à 3°C des températures moyennes. En outre, le réchauffement climatique 
+devrait favoriser la migration vers le Nord d’espèces potentiellement dangereuses, telles que 
+la dengue ou le paludisme. 
+ 
+ 
+1.1.2 La dégradation des ressources naturelles explique une part importante de ces 
+pathologies. 
+ 
+L’urbanisation et le développement économique exercent une forte pression sur les 
+différents éléments de la biosphère : 
+ 
+- 
+la qualité de l’air est dégradée par les pollutions liées aux activités humaines, qu’il 
+s’agisse des polluants primaires directement rejetés dans l’atmosphère, ou des 
+polluants secondaires tels que l’ozone. Parmi les polluants les plus nocifs, il convient 
+de citer : 
+ 
+o le dioxyde de soufre (SO2) qui provient de la combustion du fuel ou du 
+charbon par les véhicules, les centrales thermiques, certaines usines 
+d’incinération des ordures ménagères. Le dioxyde de soufre peut former de 
+l’acide sulfurique, qui entre dans la composition des pluies acides ; 
+ 
+o le dioxyde d’azote (NO2) qui provient dans sa très grande majorité du trafic 
+automobile ; 
+ 
+o les particules en suspension qui sont produites par les combustions 
+industrielles et domestiques ainsi que par les gaz d’échappement des véhicules. 
+Elles peuvent servir de support à certains composés toxiques tels que les 
+sulfates ou les métaux lourds, et pénètrent profondément dans l’appareil 
+respiratoire ; 
+ 
+o l’ozone (O3) qui est un polluant secondaire qui résulte de la transformation 
+photochimique de certains polluants primaires présents dans l’atmosphère, tels 
+que le dioxyde d’azote, sous l’effet du rayonnement solaire. La pollution à 
+l’ozone est donc particulièrement renforcée par le phénomène de 
+réchauffement climatique. 
+ 
+
+
+ 
+58
+Au total, on estime qu’une réduction de 10% du niveau moyen de pollution 
+atmosphérique se traduirait par un gain annuel de 367 vies. Le principal objectif est la 
+réduction des émissions de particules par les véhicules diesel qui constituaient 70% 
+des véhicules immatriculés en 2003 et dont près de 80% ne respectent pas les normes 
+européennes. Les poids lourds, notamment, sont responsables d’un tiers de l’impact 
+des émissions de particules liées au transport ; 
+ 
+- 
+la qualité de l’eau est globalement bonne, mais inégalement assurée. Selon les 
+dernières estimations disponibles, correspondant à l’année 20021, le taux de 
+conformité des prélèvements effectués est de l’ordre de 99% pour les unités de 
+distribution de plus de 5 000 habitants : 
+ 
+o la qualité microbiologique est conforme en permanence aux limites de qualité 
+microbiologique pour 94,2% de la population. La qualité microbiologique des 
+eaux est particulièrement bonne dans les départements les plus urbanisés et 
+plus faible dans les départements ruraux (Dordogne, Hautes-Pyrénées, Lozère, 
+Cantal…) ; 
+ 
+o la qualité physico-chimique des eaux est évaluée en fonction de leur teneur en 
+nitrates et en pesticides : 
+ 
+ pour les nitrates, 98% des débits produits d’eau étaient conformes en 
+2002 à la limite de qualité de 50 mg/l recommandée par l’OMS, 
+déterminée afin d’éviter la survenue de méthémoglobinémie chez le 
+nourrisson. En revanche, 5,6% des installations de production 
+présentaient des teneurs en nitrates comprises entre 40 et 50 mg/l, 
+niveaux auxquels le maintien de la qualité de l’eau n’est pas assuré 
+durablement. Au cours des dernières années, l’abandon des captages 
+d’eau les plus pollués a néanmoins permis d’améliorer la qualité des 
+eaux distribuées. En Bretagne, par exemple, la proportion de la 
+population ayant reçu au cours de l’année des eaux dont la teneur en 
+nitrates dépassait 50 mg/l est passée de 13,3% en 1999 à 1,3% en 
+2004 ; 
+ 
+ pour les pesticides, le code de la santé publique fixe une double échelle 
+de limites. La teneur des eaux en pesticides ne doit pas être supérieure à 
+0,10 µg/l pour chaque catégorie de pesticide (mis à part certaines 
+catégories plus nocives) et à 0,5 µg/l pour le total des substances 
+mesurées. Le nombre de pesticides recherchés a récemment été élargi, 
+passant de 217 en 1997 à 369 en 2003. En 2003, 91% de la population 
+était alimentée par une eau dont la teneur en pesticides était conforme 
+aux normes en permanence. Les départements dont la situation est la 
+plus dégradée sont situés dans la grande couronne d’Ile-de-France 
+(Oise, Seine-et-Marne, Loiret, Eure-et-Loire), ainsi que dans les 
+départements de l’Ouest (Maine-et-Loire, Deux-Sèvres, Charente) ou 
+du Sud-Ouest (Landes, Gers). 
+ 
+                                                 
+1 Source : direction générale de la santé, septembre 2005 
+
+
+ 
+59
+La réduction des émissions de polluants, notamment d’origine agricole, est un enjeu 
+majeur, auquel il faut ajouter l’amélioration de la qualité des réseaux domestiques. 
+34% des logements ont, en effet, des réseaux intérieurs en plomb et 37% sont 
+desservis par des réseaux publics en plomb dont le remplacement sera achevé en 2013. 
+Les dispositions prises pour lutter contre le saturnisme ont, cependant, été efficaces 
+puisque le nombre de cas est passé de 1 322 en 1992 à 400 en 2002 ;  
+ 
+- 
+la qualité des sols enfin : les pollutions des sols par des substances chimiques 
+cancérigènes ou neurotoxiques (plomb, chromes, hydrocarbures…) ont été identifiées 
+depuis 20 ans seulement. Les premières réponses ont principalement consisté en la 
+prévention des risques. La législation sur les installations classées pour la protection 
+de l’environnement repose sur le principe de prévention des émissions polluantes de 
+sites en activité et de traitement des sites qui ont cessé leur activité. Plus récemment, 
+la loi relative à la prévention des risques technologiques et naturels du 30 juillet 2003 
+étend les obligations et les responsabilités qui pèsent sur les gestionnaires de ces sites. 
+Elle devrait permettre une plus grande vigilance dans l’application des normes 
+existantes. 
+ 
+ 
+1.1.3 La qualité de l’environnement quotidien joue également un rôle essentiel en 
+matière de santé environnementale. 
+ 
+La qualité de la santé environnementale ne repose pas uniquement sur l’état des 
+ressources et des milieux, mais aussi sur la qualité de l’environnement quotidien, qu’il 
+s’agisse de l’environnement sonore et de l’habitat. 
+ 
+Première préoccupation, la qualité de l’environnement sonore 
+ 
+S’agissant du bruit des transports terrestres, on estime que plus de 7 millions de 
+Français, soit 12,3% de la population, sont exposés à un niveau sonore supérieur à 65 
+décibels, niveau considéré comme le seuil de gêne et de fatigue. En outre, 70% des logements 
+sont touchés par le bruit routier et 30% par le bruit ferroviaire. La quasi-totalité du réseau 
+d’Ile-de-France émet trop de nuisances sonores et ne respecte pas les normes fixées par la loi. 
+Le parc des motos et des cyclomoteurs représente plus de 2,4 millions d’unités. La législation 
+fixe à 80 décibels le niveau sonore des motos et 71 décibels le niveau sonore des scooters. Or, 
+seulement 160 infractions par an, en moyenne, sont relevées, ce qui semble très éloigné de la 
+réalité.  
+ 
+ 
+Les nuisances sonores restent le plus souvent ignorées. Les maires, qui recueillent 
+90% des plaintes, se sentent démunis face à cette question. L’enquête réalisée en 2000 
+auprès des maires de communes de plus de 5 000 habitants par le docteur F. Hugel de 
+Strasbourg montre que 85% d’entre eux estiment qu’ils ne peuvent pas exercer le pouvoir de 
+police seuls. 97,5% n’ont jamais dressé de procédure pour troubles de voisinage. Si le nombre 
+de plaintes relatives aux nuisances sonores aériennes a triplé en trois ans, sur les 323 dossiers 
+d’infraction étudiés en 2000 par l’autorité de contrôle des nuisances sonores aéroportuaires, 
+43 ont fait l’objet de sanctions et 329 restent en instance. 
+ 
+ 
+Ces nuisances ont également des répercussions économiques. Le bruit est la principale 
+préoccupation des locataires et acheteurs : 42% d’entre eux s’interrogent d’abord sur les 
+
+
+ 
+60
+nuisances sonores avant de veiller aux isolations thermiques1. Ainsi, outre les enjeux 
+sanitaires, le bruit est un enjeu patrimonial.  
+ 
+La réduction à la source du bruit peut reposer notamment sur le développement du 
+parc de véhicules électriques dont les nuisances sonores sont réduites de 50% par rapport à un 
+véhicule essence. Pour autant, leur développement reste limité puisqu’il existe moins de 450 
+bornes de recharge en France, dont plus de la moitié à Paris.  
+ 
+ 
+Seconde préoccupation, la qualité de l’habitat 
+ 
+Nous passons 80% de notre temps dans des lieux clos, habitation ou lieu de travail. 
+Les trois principales sources de pollution intérieure sont les appareils à combustion 
+(émanation de monoxyde de carbone et de dioxyde d’azote), les constituants du bâtiment 
+(fibres, composés organiques volatils...) et l’activité humaine (produits ménagers, bricolage, 
+acariens...).  
+ 
+Le syndrome des bâtiments malsains, c'est-à-dire un ensemble de symptômes dont la 
+cause ne peut être identifiée, mais qui disparaissent hors du bâtiment (troubles oculaires, 
+respiratoires, cutanés) concernerait 30% des bâtiments neufs climatisés.  
+ 
+Pour autant, l’essentiel des dangers concerne les bâtiments anciens puisqu’il s’agit 
+principalement :  
+- 
+des émanations de monoxyde de carbone dus à des chauffe-eau ou des poêles mal 
+réglés qui causent entre 100 et 300 décès par an, et 5 000 hospitalisations ;  
+- 
+des peintures au plomb, interdites depuis 1948 en raison des risques de saturnisme, qui 
+restent présentes dans de nombreuses habitations ; 
+- 
+de l’amiante, hautement cancérigène, qui ne fut interdit qu’en 1996 ; 
+- 
+des fibres de verre et de roche qui peuvent provoquer des troubles respiratoires et 
+cutanés ;  
+- 
+des moisissures et acariens qui apparaissent dans les locaux non ventilés et 
+insuffisamment chauffés, ce qui constitue l’une des principales sources d’allergie.  
+ 
+Plus d’un million de personnes, dont un quart d’enfants, vivent dans des logements 
+insalubres dont le nombre estimé varie entre 400 000 et 600 000. Humidité excessive, 
+manque de ventilation, risque d’intoxication au monoxyde de carbone, plomb... caractérisent 
+ces habitations.  
+ 
+Outre l’information insuffisante des locataires et propriétaires sur la qualité de leur habitat, 
+l’action est limitée par le coût des actions à mettre en œuvre. A titre d’exemple, le coût du 
+désamiantage de l’Université de Jussieu est estimé, selon la Cour des Comptes, à 800 M€. 
+S’agissant du plomb, le coût du remplacement des réseaux de distribution d’eau composés de 
+plomb, prévu jusqu’en 2013, a été évalué en 1995 à 18 Mds €.  
+ 
+ 
+                                                 
+1 Enquête de la Fédération nationale de l’immobilier (FNAIM) du 4 décembre 2000 
+
+
+ 
+61
+1.2 Les 
+réponses 
+aux 
+problèmes 
+de 
+santé 
+environnementale 
+restent 
+insuffisantes. 
+ 
+1.2.1. Le débat sur la santé environnementale est récent.  
+ 
+Les récentes crises sanitaires ont été le révélateur des carences de notre système 
+d’expertise et de prévention. L’amiante a été interdite en 1980 en Allemagne, en 1982 en 
+Suède. Il fallut attendre 1996 pour que la France interdise son utilisation. Aujourd’hui, 90% 
+des sites ont été désamiantés en Allemagne alors qu’en France, seulement 57% des 
+établissements d’enseignement touchés par la législation sur l’amiante sont déjà désamiantés. 
+ 
+Jusqu’à une date récente, le dispositif français se caractérisait par son manque de 
+lisibilité et l’absence d’une hiérarchie claire des priorités : la stratégie nationale du 
+développement durable élaborée en 2003 fixe 600 objectifs dans un document de 300 pages. 
+Dans l’attente d’un projet de loi sur la santé publique, la multiplication de plans d’action 
+nationaux, faute d’être hiérarchisés, interdit de mobiliser des moyens importants pour 
+atteindre des résultats significatifs. Sont ainsi en vigueur aujourd’hui le plan canicule 
+(annoncé le 5 mai 2004), le plan climat (juillet 2004), le plan légionellose (présenté le 7 juin 
+2004), le plan asthme (annoncé en janvier 2002), le plan de mobilisation nationale contre le 
+cancer (présenté le 24 mars 2003), le plan bruit, le plan éthers de glycol (annoncé le 26 février 
+2003), le plan téléphonie mobile (annoncé le 17 décembre 2003) ou encore le plan d’action 
+pour la réduction des émissions atmosphériques 2003 – 2010. 
+ 
+ 
+1.2.2. Le plan national santé environnement (PNSE)  
+ 
+Présenté en 2003, ce plan s’appuie sur un diagnostic très complet des différentes 
+pollutions qui affectent la santé humaine, réalisé par la Commission d’orientation sur la santé 
+environnementale qui a remis son rapport au Premier ministre le 12 février 2004. Il propose 
+donc deux orientations majeures : 
+ 
+- 
+des actions de prévention et de maîtrise des risques sanitaires liés à la qualité des 
+ressources (eau, air) et aux produits chimiques ;  
+ 
+- 
+des actions de développement de la culture et des connaissances en santé 
+environnementale partant du constat de la pauvreté de notre expertise.  
+ 
+A partir de ce diagnostic, le PNSE fixe 12 actions prioritaires devant être mises 
+en œuvre à plus ou moins court terme : réduction des émissions de particules des moteurs 
+diesel de 30% d'ici à 2010, réduction des émissions toxiques industrielles, installation d'un 
+périmètre de protection sur l'ensemble des 36 000 captages d'eau du robinet (80% des 
+installations concernées en 2008 contre 37% aujourd'hui, 100% en 2010), amélioration de la 
+qualité de l'air et de l'eau, recensement de la qualité sanitaire des bâtiments, étude 
+épidémiologiques sur les maladies infantiles...  
+ 
+Concernant les émissions industrielles, un programme de réduction des émissions de 
+dioxines (-80%), de cadmium (-50%), ou encore de plomb (-65%), devait être imposé par 
+arrêté préfectoral aux installations concernées.  
+ 
+
+
+ 
+62
+S'agissant des maladies infantiles liées à la pollution (un nourrisson sur trois est 
+atteint de bronchiolite en ville), une vaste étude épidémiologique réalisée sur 20 000 enfants 
+(qui seront suivis de la gestation à l'âge adulte) a été lancée.  
+ 
+Encadré 18. Réduire la pollution chimique : le projet de règlement européen REACH 
+ 
+REACH (pour Recording, Evaluation, Authorization for CHemicals) est un projet 
+de règlement communautaire permettant de rassembler dans un seul texte l’ensemble 
+des dispositions existant jusqu’alors en matière de produits chimiques. REACH organise 
+un système d’encadrement communautaire de l’activité chimique, en imposant 
+l’enregistrement de toutes les substances chimiques auprès d’un agence européenne créée à 
+cet effet, l’évaluation par les entreprises elles-mêmes des risques que fait encourir l’usage de 
+ces 
+produits 
+et 
+un 
+système 
+d’autorisation 
+pour 
+les 
+substances 
+« extrêmement 
+préoccupantes »1.  
+ 
+Actuellement, toutes les substances mises sur le marché de 1970 à 1981 sont recensées 
+dans l’inventaire européen des substances chimiques commercialisées existantes (EINCES), 
+soit 100 000 substances environ. Les substances introduites après 1981 sont inscrites à la liste 
+européenne des substances chimiques notifiées (ELINCS), soit 3 000 substances. Tout 
+fabricant doit fournir un dossier technique et une proposition de classification et d’étiquetage. 
+En France, l’institut national de recherche et de sécurité (INRS) assure le contrôle des risques 
+encourus par l’homme.  
+ 
+Or, seules quelques centaines des 103 000 substances recensées ont fait l’objet 
+d’études de toxicité approfondies. Entre 1993 et 1999, sur 824 notifications de mise sur le 
+marché de nouvelles substances chimiques, seules 34% étaient assorties d’une évaluation des 
+risques. Les fiches de l’INRS ne concernent que 239 substances. Les Etats-Unis ne font guère 
+mieux puisque l’agence américaine pour la protection de l’environnement ne connaît que 600 
+substances dans sa base de donnée IRIS. Dans l’Union européenne, la plupart des évaluations 
+des risques sont effectuées par l’Allemagne (34%) et le Royaume-Uni (25%). Or, dans 10% 
+des cas, les autorités ont jugé que les substances faisaient difficulté. Contrairement au 
+principe du pollueur-payeur, ces analyses sont effectuées par les pouvoirs publics.  
+ 
+Parmi les substances connues, les éthers de glycol dont plus de 30 000 tonnes sont 
+consommées chaque année en France sont, pour certains, toxiques pour la reproduction. Les 
+hormones de synthèse, pesticides et composés organostanniques sont suspectés d’entraîner 
+des dérèglements du système endocrinien.  
+ 
+Plusieurs produits ont déjà été encadrés : 
+ 
+- certains polluants organiques persistants (POP), essentiellement des pesticides, 
+ont vu leur production interdite par la convention de Stockholm (PNUE, mai 2001) ; 
+ 
+- les métaux lourds sont encadrés par la convention de Genève de 1978 (protocole 
+de 1998) qui prévoit la réduction des émissions de plomb, de cadmium et de mercure à des 
+niveaux inférieurs à 1990 ; 
+ 
+- la convention de Rotterdam (PNUE/FAO septembre 1998) rend obligatoire la 
+procédure d’information et de consentement préalable pour l’importation de produits 
+chimiques et pesticides dangereux ; 
+ 
+ 
+                                                 
+1 Exemple : cancérigènes 
+
+
+ 
+63
+- la Commission européenne a préconisé l’abandon de certains additifs (plomb, 
+cadmium) dans le plastique dit PVC (Livre vert sur les problèmes environnementaux du 26 
+juillet 2000). Elle a par ailleurs établi une liste de 553 substances artificielles et neuf 
+hormones dont les effets endocriniens doivent être en priorité évalués (14 juin 2001). Par 
+ailleurs, la Commission européenne a adopté le 13 février 2001 un Livre blanc établissant une 
+stratégie pour la future politique des substances chimiques. Les principes de précaution, de 
+substitution des substances les plus dangereuses et de pollueur-payeur guident ce travail ;  
+ 
+- enfin, s’agissant des éthers de glycol, les ministères de l’environnement et de la 
+santé ont adopté un plan d’action visant à limiter au strict minimum leur utilisation en milieu 
+professionnel.  
+ 
+Le programme européen REACH prévoit des analyses toxicologiques pour toutes les 
+substances produites à plus d’une tonne par an en Europe. La France n’a jamais fait de 
+propositions pour la réduction des risques puisque les actions, dans le cadre de la législation 
+sur les installations classées, touchent les polluants dont la toxicité est avérée, tels que le 
+plomb, les dioxines, le benzène, le mercure, le cadmium et le chlorure.  
+ 
+La France a récemment décidé de soutenir cette initiative dont le coût est estimé entre 
+2,8 et 5,2 Mds € sur 11 ans, soit 0,1% du chiffre d’affaires annuel de l’industrie chimique 
+européenne. Les gains pour la santé publique sont évalués, par la Commission européenne, à 
+50 Mds € sur 30 ans. La principale difficulté tient à la faiblesse de la recherche et des 
+capacités d’expertise françaises.  
+ 
+ 
+1.2.3 
+Faute d’une culture de santé publique et d’une expertise solide, la santé 
+environnementale reste une politique fragile. 
+ 
+L’essentiel des moyens affectés à la santé environnementale reste concentré sur 
+l’application de la réglementation. Ainsi, les dotations affectées à l’environnement par le 
+ministère de la Recherche s’élèvent à 470 Mds € en 2001. Le déficit avéré d’expertise dans 
+l’évaluation des risques environnementaux et professionnels se manifeste à tous les niveaux. 
+Les experts français sont absents des instances européennes et internationales qui travaillent 
+sur le sujet. Notre pays fournit moins d’experts dans les instances internationales que le 
+Danemark, le Royaume-Uni ou les Pays-Bas. Le corps médical et les professionnels de santé 
+sont peu mobilisés sur ces questions puisque les formations principalement axées sur les soins 
+accordent peu de place à l’analyse des facteurs de risque. Les médecins du travail et les rares 
+spécialistes de la santé publique sont formés aux enjeux environnementaux, néanmoins la 
+question des expositions professionnelles est privilégiée. Ainsi, les toxicologues capables 
+d’effectuer un diagnostic sur des expositions multi-factorielles sont rares en France.  
+ 
+Par ailleurs, les progrès institutionnels sont encore limités. La direction générale de la 
+santé s’est dotée depuis le 21 juillet 2000 d’une sous-direction de la gestion des risques et des 
+milieux. Le 9 mai 2001 a été créée l’agence Française de sécurité sanitaire 
+environnementale. Sa mission est de contribuer à la sécurité sanitaire dans le domaine de 
+l’environnement et de fournir au gouvernement une expertise scientifique et technique. Elle 
+n’est toutefois opérationnelle que depuis 2002. Ce sont aujourd’hui 64 personnes, pour un 
+budget de 3,7 M€, qui sont chargés d’effectuer cette expertise en s’appuyant sur une 
+quinzaine d’organismes.  
+ 
+ 
+
+
+ 
+64
+ 
+2. Vers une consommation saine et respectueuse de l’environnement 
+ 
+2.1 Une consommation alimentaire d’un type nouveau  
+ 
+En l’espace d’un demi-siècle, la consommation des Français a profondément changé. 
+C’est la conclusion à laquelle aboutit un rapport sénatorial consacré aux Nouveaux apports de 
+la science et de la technologie à la qualité et à la sûreté des aliments1.  
+ 
+2.1.1 La consommation alimentaire des Français peut paraître à bien des égards 
+paradoxale. 
+ 
+D’un côté, la consommation s’est adaptée à la modernité. L’alimentation est devenue 
+plus compliquée puisque l’on mange de moins en moins d’aliments simples et de plus en plus 
+d’aliments composés, d’origines diverses, grâce aux productions de l’industrie agro-
+alimentaire. Aujourd’hui « 70 à 80% des aliments qui nous sont proposés sont des aliments 
+transformés »2. De même, le recours à divers colorants et conservateurs est en forte 
+augmentation. L’alimentation est en même temps beaucoup plus variée qu’elle ne l’était il y a 
+cinquante ans. Aujourd’hui, on estime entre 180 000 et 200 000 le nombre d’aliments 
+proposés au consommateur. Plus personne n’a recours à une alimentation centrée sur un 
+aliment (pomme de terre par exemple). 
+ 
+D’un autre côté, on peut observer chez les consommateurs un regain d’intérêt pour 
+les produits de qualité ou du terroir. C’est par exemple ce que traduit la création des 
+appellations « label rouge » (apparues en 1965) et le succès croissant des appellations 
+d’origine contrôlée (aujourd’hui 70 désignent des produits alimentaires, 467 des produits 
+viticoles). 
+ 
+Encadré 19. L’agriculture biologique : une manière de réconcilier environnement et 
+agriculture ? 
+ 
+Près de 40% des Français déclarent avoir consommer des produits bio dans l’année, 
+dont 15% régulièrement. Ce choix est moins  motivé par le souci du respect de 
+l’environnement (10%) que par la conviction que ces produits sont naturels (34 %) et bons 
+pour la santé (32%).  
+ 
+Le label « agriculture biologique » a été défini par les règlements européens3. 
+Actuellement, en France, les surfaces cultivées pour le bio sont estimées à 419 750 hectares. 
+Près de 10 000 exploitations sont certifiées.  
+ 
+Le potentiel de développement de ce marché est important puisque 73% des Français 
+sont convaincus que la consommation de produits issus de l’agriculture biologique est bonne 
+pour la santé et 66% considèrent ce label comme une garantie de qualité4.  
+ 
+                                                 
+1 Rapport de C. Saunier au nom de l'office parlementaire d'évaluation des choix scientifiques et techniques, 14 
+avril 2004 
+2 Ibid. 
+3 CEE 2092/91 du 24 juin 1991 et CE 1804/99 du 19 juillet 1999 
+4 Sondage CSA Printemps bio de 2001 
+
+
+ 
+65
+Son développement est cependant pénalisé par le surcoût de ce type de production 
+pour les agriculteurs, constitué par la faiblesse des volumes commercialisés, le besoin de main 
+d’œuvre supplémentaire estimé à 20% et le coût de la certification. S’il suffit à un industriel 
+de préciser la présence de certains composants dans un produit, sans détailler leur part, 
+l’agriculteur bio doit prouver la « naturalité » de son produit au terme de coûts d’analyse 
+importants. Le surcoût est de l’ordre de 10% à 50% selon le type de produit en France.   
+ 
+Sur les rapports entre agriculture biologique et santé, aucune étude totalement 
+convaincante n’existe. Une étude de l’AFSSA1 sur le sujet conclut que les bénéfices 
+nutritionnels et le caractère sain des aliments ne sont pas avérés, si ce n’est la garantie que ces 
+produits sont indemnes de pesticides et moins touchés par les nitrates. L’étude de H. Joyeux 
+et M. Gerber de l’INSERM2 compare 20 produits issus de l’agriculture biologique, raisonnée 
+et conventionnelle. Elle conclut pour sa part que les produits biologiques ont une qualité 
+nutritionnelle de 30% supérieure.  
+ 
+ 
+2.1.2 La consommation se fait selon des habitudes différentes. 
+ 
+La désaisonnalisation des produits se développe, sous la pression de l’avènement 
+d’un marché mondial et de la croissance de l’agriculture hors-sol. Aujourd’hui, on peut 
+trouver des fraises sur les marchés français à n’importe quelle saison. 
+ 
+De même, la manière de consommer est différente. Les repas sont de moins en 
+moins suivis de manière formelle (c'est-à-dire à table, à heure fixe avec un nombre de plats 
+déterminés) : le repas devient plus nomade et se révèle de moins en moins équilibré3. 
+L’obésité est en nette augmentation en France. Selon l’organisation mondiale de la santé 
+(OMS), l'obésité, qui n'affectait que 6% de la population en 1990, en affectait 11,3% en 2003. 
+Et depuis six ans, elle progresse annuellement de 17%. A ce rythme, la France devrait 
+atteindre le taux d'obésité américain vers 2020. Il s’agirait dès lors d’un véritable problème de 
+santé publique.  
+ 
+ 
+2.2 Une consommation très soucieuse de la sécurité 
+ 
+La sécurité alimentaire inquiète. Une telle appréhension n’est pas toujours dénuée de 
+fondement. Une étude réalisée conjointement par l'INVS et l'AFSSA et publiée le 
+10 mai 2004 explique que plus de 200 000 personnes par an sont atteintes de maladies 
+d'origine alimentaire en France. « Le nombre total annuel de cas hospitalisés pour une 
+infection d'origine alimentaire a été estimé entre 10 188 et 17 771 » dans les années 90. Sur la 
+même période, entre 228 et 691 décès par an ont eu une origine alimentaire.  
+ 
+A la suite des scandales sanitaires évoqués précédemment, l’opinion a manifesté un 
+net regain d’intérêt envers l’exigence de transparence concernant l’origine des produits 
+consommés.  
+                                                 
+1 AFSSA, 2003, « Evaluation des risques et des bénéfices nutritionnels et sanitaires des aliments issus de 
+l’agriculture bio »  
+2 Etude ABARAC, 2000 
+3 Enquête INCA du CREDOC - 2000 
+
+
+ 
+66
+ 
+Afin de renforcer la sécurité alimentaire, la France a créé en 1998 l’agence française 
+de sécurité sanitaire des aliments. Sa mission est d’évaluer les risques sanitaires et 
+nutritionnels des aliments destinés à la consommation par l’homme ou les animaux. 
+L’AFSSA est une agence dotée de réelle capacité d’expertise et du pouvoir de gestion des 
+risques, ce qui est une exception dans le paysage des agences françaises. Près de 900 agents, 
+dont 76% affectés aux laboratoires, y travaillent.  
+ 
+L’AFSSA a été critiquée pour sa communication à l’occasion de crises et parfois sa 
+lenteur. Pour autant, l’office parlementaire d'évaluation des choix scientifiques et 
+technologiques estime que l’essentiel des difficultés viennent de facteurs extérieurs au 
+fonctionnement de l’AFSSA, notamment :  
+o la réticence du ministère de l’Agriculture à la transparence et à la rapidité : tel fut le 
+cas en mai 2003 lorsque l’importation de lots de poulets infectés du virus de la grippe 
+aviaire n’a pas été signalée dans des délais raisonnables ;  
+o la réticence de certains ministères à mettre à disposition leurs laboratoires ; 
+o le volume d’avis demandés : en moyenne plus de 300 par an, dont 25% sur des textes 
+réglementaires. Cette saisine est excessive puisqu’elle n’est que facultative pour les 
+textes réglementaires ; 
+o la distinction des produits relevant de la responsabilité de l’agence par rapport aux 
+produits phytosanitaires dont l’analyse de l’éco-toxicité relève du ministère de 
+l’Agriculture.  
+ 
+ 
+Encadré 20. Les organismes génétiquement modifiés (OGM) : les questions en débat 
+ 
+La France utilise très peu les OGM1, par rapport aux Etats-Unis, aux pays émergents et 
+même à certains pays européens.  
+ 
+Pour ce qui est des seules plantes génétiquement modifiées (PGM), en 2004, les 
+surfaces cultivées en France (hors essais) se montaient à 500 ha2, alors que l’Espagne y 
+consacre 58 000 ha. Les OGM comptent aux Etats-Unis pour un tiers des cultures de maïs et 
+deux tiers des cultures de soja. Au niveau mondial, ce sont 81 millions d’ha qui sont cultivés 
+(avec un taux de croissance de l’ordre de 10% par an3) et leur répartition montre la prévalence 
+des Etats-Unis. 
+                                                 
+1 Il est ici fait essentiellement question des organismes modifiés par voie de transgénèse, végétaux, mais aussi 
+animaux (saumons, souris) ou bactériens. La transgénèse, technique de pointe du génie génétique et 
+biomoléculaire, consiste à insérer dans le patrimoine génétique d’un organisme un gène appartenant à un autre 
+organisme (le transgène). Il y a alors transfert de matériel génétique d’un être vivant à un autre (modification du 
+génotype), dans le but de modifier un ou plusieurs caractères physiologiques, anatomiques, biochimiques, etc. 
+(modification du phénotype). 
+2 Site ogm.gouv.fr 
+3 PASTOR J-M., Quelle politique des biotechnologies pour la France ? Mission d'information sur les enjeux 
+économiques et environnementaux des organismes génétiquement modifiés, rapport d’information du Sénat n° 
+301, 2002-2003 
+
+
+ 
+67
+Graphique 12. Répartition des surfaces mondiales de cultures OGM (2004) 
+Source : International service for the acquisition of agri-biotech applications 
+ 
+En France, les essais en plein champ sont en voie de raréfaction : 17 ha en 2003,      
+7 ha en 2004, sachant que les surfaces ont considérablement baissé depuis les années 90 (plus 
+de 385 ha en 1999), tout comme le nombre d’autorisations demandées à l’autorité publique 
+(120 en 1997, 10 en 2004). 
+ 
+  
+Le cadre juridique 
+ 
+Les produits OGM bénéficient d’une protection sous forme de brevet, comme c’est le 
+cas des semences. Les agriculteurs doivent respecter la propriété industrielle (par exemple, ne 
+pas réutiliser les semences d’une année sur l’autre), ce qui pose la question de la dépendance 
+agricole et celle de la liberté de la recherche. 
+ 
+Les OGM doivent recevoir une autorisation pour être mis sur le marché ou testés 
+en plein champ : 
+ 
+- pour les essais en plein champ (ou « dissémination volontaire »), ce sont les autorités 
+nationales qui sont compétentes, après expertise conduite notamment par l’agence française de 
+sécurité sanitaire des aliments (AFSSA) ;  
+ 
+- pour les mises sur le marché, c’est l’Union européenne qui détient l’essentiel des 
+compétences1 : les demandes d’autorisation sont adressées à l’Etat membre, qui conduit sa 
+propre évaluation ; si celle-ci est positive, il transmet le dossier à la Commission qui informe 
+les autres Etats membres ; en l’absence d’objection, la Commission autorise la mise sur le 
+marché ; en cas d’objection de l’un d’eux, une série de consultations est prévue, avec le cas 
+échéant l’intervention du Conseil des ministres de l’agriculture (unanimité). Un moratoire était 
+en vigueur depuis 1999, de telle sorte qu’aucune nouvelle mise sur le marché de produit OGM 
+n’a été possible pendant cinq ans. Ce moratoire a été levé en 2004 lorsque la Commission a 
+autorisé la commercialisation du maïs Bt11 de Novartis/Syngenta.  
+  
+L’Union européenne a autorisé 16 OGM (ou produits issus d’OGM) jusqu’à ce jour, 
+essentiellement des maïs et des sojas.  
+ 
+                                                 
+1 La Commission et le Conseil sont assistés de l’agence européenne de sécurité des aliments (AESA).  
+Paraguay
+ 1,50%
+Chine
+ 4,60%
+Brésil
+6,20%
+Canada
+ 6,70%
+Argentine
+ 20%
+Etats-Unis
+58,80%
+autres
+ 2%
+
+
+ 
+68
+Régime d’autorisation 
+Végétal (nom de la société détentrice du brevet1)
+GM autorisées pour tout usage  
+(importation, transformation, commercialisation de semences,  
+commercialisation du végétal, culture) 
+Tabac (SEITA), maïs Bt176 (Novartis/Syngenta), maïs  
+Bt (Monsanto), maïs (AgrEvo) 
+OGM autorisées pour la transformation industrielle 
+Soja (Monsanto), maïs Bt11 (Novartis/Syngenta) 
+OGM autorisées pour la culture et la commercialisation des semences 
+(pas pour la commercialisation du végétal) 
+Chicorée (Béjo-Zaden) 
+OGM dont les produits sont autorisés pour la filière alimentaire humaine 
+Soja Roundup Ready, divers maïs, divers colzas (huile) 
+OGM dont les produits sont autorisés pour la filière alimentaire animale 
+Sojas, maïs, colza 
+ 
+Tableau 4. Les OGM végétaux autorisés en France 
+Source : ogm.gouv.fr 
+ 
+Les flux internationaux d’OGM résultant des échanges commerciaux font l’objet 
+d’une information spécifique d’Etat à Etat (protocole de Carthagène de 2000, non signé par 
+les Etats-Unis).  
+ 
+Le public bénéficie d’un régime d’information sur la technologie OGM :  
+ 
+  
+ - les produits OGM doivent pouvoir être repérés par le consommateur : il existe à cet effet 
+une obligation d’étiquetage pour tout produit contenant plus de 0,9% d’OGM introduits de 
+manière fortuite, et plus de 0% d’OGM introduits de manière volontaire ; 
+ 
+- le public a le droit d’être informé des risques que font peser les OGM2 ; 
+ 
+- le public est informé des essais réalisés en plein champ3. 
+ 
+Texte 
+Transposé en droit français 
+Contenu 
+Directive 90/219/CEE du 
+Conseil 
+Loi 92-654 relative au contrôle de l’utilisation et de la 
+dissémination des OGM 
+Utilisation d’OGM en milieu confiné (autorisations) 
+Directive 2001/18/CE du 
+Conseil et du Parlement 
+européen 
+Absence 
+pour 
+l’instant 
+de 
+transposition 
+(la 
+Commission a engagé une procédure en manquement)
+Dissémination volontaire d’OGM dans l’environnement 
+(essais en plein champ) ainsi que commercialisation des 
+OGM ; 
+dérogations 
+nationales 
+aux 
+autorisations 
+communautaires de mise sur le marché 
+Règlements 1829/2003 et 
+1830/2003 
+Sans objet 
+ 
+Procédure centralisée d’évaluation scientifique et 
+d’autorisation de mise sur le marché des OGM, 
+information du consommateur par étiquetage, etc. 
+Directive 98/44/CE 
+Loi n°2004-1338 du 8 décembre 2004 relative à la 
+protection de inventions biotechnologiques 
+Brevets sur les OGM 
+Tableau 5. La réglementation relative aux OGM  
+Source : ogm.gouv.fr 
+ 
+ 
+Les risques pour la santé humaine 
+ 
+Aucun effet toxique n’a pour l’instant été recensé4. 
+ 
+Le risque allergique existe, mais il est faible. Un seul cas d’allergie a été rapporté à ce 
+jour (aux Etats-Unis, une cinquantaine de consommateurs ont fait état de problèmes légers 
+avec des tacos de maïs). Un cas d’OGM hautement allergique a par ailleurs été repéré avant 
+commercialisation (le gène d’une protéine de la noix du Brésil avait été implanté dans du soja ; 
+cette protéine s’est avérée être un allergène majeur).  
+ 
+                                                 
+1 Les grands industriels des OGM sont Monsanto, Novartis/Syngenta, DuPont-Pioneer, Bayer, Limagrain (en 
+France). 
+2 Code de l’environnement, article L 125-3 : « Toute personne a le droit d’être informée sur les effets que la 
+dissémination volontaire d’OGM  […] peut avoir pour la santé publique ou l’environnement […] ». 
+3 Une fiche d’information du public doit être remise lors de toute demande d’autorisation d’essai en plein champ, 
+et les maires doivent afficher un avis d’information. La directive n°2001/18/CE prévoit qu’un registre public des 
+essais en plein champ doit être tenu. La même directive prévoit une participation du public (consultation) ; pour 
+l’heure, il n’y a rien de formalisé en droit français car la directive n’a pas encore été transposée. 
+4 United Kingdom Science Review Panel 
+
+
+ 
+69
+Le risque de dissémination de gènes de résistance aux antibiotiques est plus 
+sérieux. L’organisation mondiale de la santé et l’organisation des Nations-Unies pour 
+l’alimentation et l’agriculture (FAO) ont déconseillé en 2000 l’utilisation de tels transgènes 
+dont l’Union européenne interdit progressivement l’usage1 (interdiction complète en 2008, y 
+compris pour la recherche).  
+ 
+Le maillon faible de l’évaluation des risques des OGM pour la santé humaine reste 
+l’évaluation des conséquences de long terme de l’ingestion d’OGM2. L’Académie nationale 
+de médecine faisait toutefois remarquer en 2002 que des millions de personnes consomment 
+des OGM depuis des années sans qu’aucun problème de santé ait été rapporté dans le long 
+terme3. 
+ 
+ 
+Les risques environnementaux  
+ 
+Le principal risque environnemental  est celui de la dissémination des transgènes  
+(contamination de plantes proches par voie pollinique). Il est avéré et élevé pour le colza 
+(croisements possibles avec d’autres plantes de la famille des crucifères comme la moutarde 
+des champs), mais nul pour le maïs en France, car la flore française ne compte aucun végétal 
+apparenté. 
+ 
+Les risques de dissémination dans les cultures contiguës non OGM sont plus 
+importants, même s’ils diminuent avec la distance. Cela justifierait que l’on mette en place un 
+système de « distances de sécurité » entre les différents types de cultures et que l’on pratique 
+des mises en culture décalées dans le temps (pour éviter que les floraisons soient simultanées). 
+En tout état de cause, il est impossible d’atteindre 0% de contamination si l’on souhaite 
+l’existence d’une agriculture OGM.  
+ 
+Les effets sur la biodiversité ne sont pas nets. Les effets du maïs Bt sur le papillon 
+Monarque sont négligeables, selon un avis de 1999 de la commission du génie biomoléculaire. 
+Dans ce même avis, cette commission recommande toutefois une biovigilance accrue. 
+ 
+S’agissant du développement de phénomènes de résistance chez les insectes, le principe 
+de précaution impose que l’on prenne des mesures de prudence (rotation des cultures d’une 
+année sur l’autre, ou présence à proximité des parcelles OGM de parcelles non OGM « de 
+refuge » qui permettent d’entretenir la sensibilité des parasites aux insecticides génétiques).  
+ 
+ 
+Qu’il s’agisse de risques pour la santé humaine ou de risques environnementaux, 
+c’est moins le principe de l’OGM qui fait difficulté, que l’existence éventuelle d’OGM 
+induisant des effets réellement nocifs. La technologie de modification génétique est en effet 
+déjà largement employée à des fins thérapeutiques : des bactéries (voire des animaux) sont 
+utilisées pour la production d’insuline, la levure de bière est utilisée pour la production du 
+vaccin contre l’hépatite A. Un médicament sur six est issu du génie biologique selon le Sénat4.  
+ 
+ 
+                                                 
+1 Directive 2001/18/CE 
+2 LE DEAUT J-Y. et MENARD C., Les OGM : une technologie à maîtriser – 60 propositions pour une approche 
+progressive au cas par cas, rapport de l’Assemblée nationale, 2005 
+3 Communiqué du 10 décembre 2002 
+4 PASTOR J-M., Quelle politique des biotechnologies pour la France ? Mission d'information sur les enjeux 
+économiques et environnementaux des organismes génétiquement modifiés, rapport d’information du Sénat n° 
+301, 2002-2003 
+
+
+ 
+70
+2.3 Une consommation soucieuse des effets à long terme 
+ 
+La consommation ne crée pas seulement des effets immédiats.  
+ 
+La France a ainsi produit 655 millions de tonnes de déchets en 2002, dont 375 millions 
+de tonnes de déchets agricoles, 130 millions de tonnes provenant du BTP et des travaux 
+publics, 103 millions de tonnes de déchets industriels et 22 millions de tonnes de déchets 
+ménagers (chaque Français produit donc 1 kg d’ordures ménagères par jour)1. Seulement 21 
+millions de tonnes sont recyclées ou valorisées (dont 13 millions de tonnes d’ordures 
+ménagères) 2. 
+Mise en 
+décharge 52%
+Incinération 
+avec 
+récupération 
+d'énergie 26%
+Incinération 
+sans 
+récupération 
+d'énergie 2%
+Traitement 
+biologique 9%
+Tri et recyclage 
+11%
+ 
+Graphique 13. Le traitement des déchets (2002) 
+Source: ADEME 
+ 
+Cette quantité, croissante de déchets, comme dans tous les pays développés, 
+soulève plusieurs problèmes graves en termes de menaces environnementales, de risques 
+sanitaires et de gaspillage des ressources, mais aussi d’inflation des coûts et de saturation des 
+infrastructures de traitement. La politique de récupération et d’élimination des déchets, 
+désormais inscrite dans le cadre de la stratégie nationale pour le développement durable 
+adoptée en 2003, vise à réduire leur nocivité, à prévenir à la source la production des déchets, 
+à développer le recyclage et la valorisation ainsi qu’à promouvoir la sensibilisation du public.  
+ 
+Une loi cadre sur les déchets a été adoptée le 13 juillet 1992, afin de compléter et  
+rénover celle du 15 juillet 1975. Elle a notamment assuré la rationalisation des décharges 
+françaises (mise en conformité des usines d’incinération et fermeture des décharges non 
+autorisées) et mis en place le développement de la collecte sélective et de circuits de 
+retraitement de produits en fin de vie (piles, huiles, pneus etc.).  
+ 
+Durant les dix années suivantes, des progrès quantitatifs sont intervenus. La part 
+de recyclage et de traitements biologiques sur le total de la collecte des déchets a par exemple 
+augmenté de 14 à 20% entre 1992 et 2002. La modernisation du parc des incinérateurs a 
+également entraîné une forte diminution des émissions de dioxine. Tous les incinérateurs 
+polluants sont aujourd’hui fermés.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+La production de déchets continue malgré tout d’augmenter d’année en année : les 
+quantités collectées ont progressé de 1,85% en moyenne par an entre 1992 et 20023. 
+                                                 
+1 Site IFEN 
+2 Site ADEME 
+3 DUFEIGNEUX J.-L., Le service public des déchets ménagers, Commissariat général du Plan, 2004 
+
+
+ 
+71
+Quelques mesures, orientées vers le grand public (autocollant « Stop pub »), ont été prises en 
+février 2004 par Roselyne Bachelot, alors ministre de l’Ecologie et du développement 
+durable. Les enseignes de la grande distribution ont également pris l’engagement en 
+novembre 2003 de diminuer les quantités de sacs en plastique distribués aux clients grâce à 
+l’amélioration de l’information et à l’offre d’alternatives (sacs payants par exemple). Les 
+quantités distribuées en 2004 ont diminué de 15% par rapport à l’année précédente. 15 
+milliards de sacs plastiques sont néanmoins encore utilisés par les Français lors de leurs 
+courses. 
+ 
+Malgré les apparences, le bilan de la collecte sélective est décevant : moins d’un 
+Français sur deux y aurait effectivement recours.  
+ 
+La loi cadre de 1992 avait également prévu qu’à compter du 1er juillet 2002, les 
+installations d’élimination des déchets par stockage se limiteraient à accueillir des déchets 
+« ultimes » (i.e. qui ne sont plus susceptibles d’être traités). Ce n’est toujours pas le cas. De 
+même, il n’y a pas eu de diversification des modes de traitement (la mise en décharge et 
+l’incinération dominent encore). La disponibilité des capacités nécessaires de traitement et 
+de stockage reste gravement problématique: selon le Commissariat au Plan, les deux tiers 
+des départements connaîtront à moyen terme (2010) une situation de pénurie grave1. Si les 
+oppositions collectives de citoyens contre les projets d’installation d’infrastructures de 
+traitement deviennent de plus en plus nombreuses, les communes pourront cependant bientôt 
+prélever une taxe de 3 € par tonne de déchets prise en charge sur leur territoire afin de les 
+inciter à accueillir de telles structures. 
+ 
+La France peine à respecter des exigences européennes croissantes en matière de 
+développement du recyclage et de la valorisation. En mars 2004, la Commission a porté de 
+25% à 55% la proportion de déchets d’emballage qui devront être recyclés d’ici à 2008. La 
+directive 2002/96/CE du 27 janvier 2003, dont la mise en œuvre en France prend du retard, 
+demande que 75% des équipements électriques et électroniques soient collectés et valorisés 
+d’ici à 2006. La directive 2000/53/CE du 18 septembre 2000 exige de son côté que 85% du 
+poids des véhicules « hors d’usage » soient recyclés, réutilisés ou brûlés en récupérant 
+l’énergie pour le 1er janvier 2006 (95% pour 2015).  
+ 
+ 
+La maîtrise des coûts a été rendue de plus en plus difficile par l’accroissement du 
+volume des déchets, la hausse des dépenses de traitement et les nouvelles exigences 
+environnementales. Le coût de la gestion des déchets a plus que doublé en quinze ans. Celui 
+des déchets ménagers atteint aujourd’hui environ 100 € la tonne2. Il est payé à plus de 90% 
+par le contribuable et moins de 5% par les producteurs et les distributeurs3. Malgré quelques 
+modifications apportées au financement du service public des déchets (possibilité de moduler 
+la taxe d’enlèvement des ordures ménagères en fonction du coût du service rendu), les élus 
+locaux (les communes sont responsables de l’élimination des déchets ménagers) réclament 
+toujours une véritable implication financière des industriels dans la gestion des déchets. Ceux-
+ci se contentent pour le moment de proposer un partage des coûts sur le modèle du tri sélectif 
+des emballages (financement de 50% du coût du traitement). Les collectivités locales jugent 
+cet apport trop insuffisant. 
+                                                 
+1 « Les nouveaux filons du marché des déchets », La Tribune, 23 septembre 2005 
+2 Ibid. 
+3 Ibid. 
