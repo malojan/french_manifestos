@@ -1,0 +1,8 @@
+OCR tesseract fra, 2026-11-19 (tesseract 5.5.0, 300 dpi, psm 1) — source : EUR2019_AUTRES_PF_neutre-et-actif.pdf
+
+--- page 1 ---
+Je suis Français
+Je suis Citoyen Européen FFT"
+Je suis NEUTRE ET ACTI IVE
+
+Retrouvez notre programme sur la £
