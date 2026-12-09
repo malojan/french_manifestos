@@ -1,0 +1,12 @@
+# Only data is published: documents, extracted text, index and sentence files.
+/*
+!/.gitignore
+!/README.md
+!/index.csv
+!/pdf/
+!/txt/
+!/data/
+/data/*
+!/data/manifestos/
+!/data/manifestos-cap/
+.DS_Store

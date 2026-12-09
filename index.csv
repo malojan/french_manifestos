@@ -1,0 +1,298 @@
+file,election,year,party_family,party_code,doc_type,detail,pages,chars,text_layer,pdf,txt
+PRE1965_AUTRES_PF_T1_marcilhacy,présidentielle,1965,Autres,AUTRES,profession de foi,T1_marcilhacy,4,5419,oui,pdf/PRE1965/PRE1965_AUTRES_PF_T1_marcilhacy.pdf,txt/PRE1965/PRE1965_AUTRES_PF_T1_marcilhacy.txt
+PRE1965_PS_PF_T2_mitterrand,présidentielle,1965,PS,PS,profession de foi,T2_mitterrand,4,6570,oui,pdf/PRE1965/PRE1965_PS_PF_T2_mitterrand.pdf,txt/PRE1965/PRE1965_PS_PF_T2_mitterrand.txt
+PRE1969_AUTRES_PF_T1_rocard,présidentielle,1969,Autres,AUTRES,profession de foi,T1_rocard,4,8220,oui,pdf/PRE1969/PRE1969_AUTRES_PF_T1_rocard.pdf,txt/PRE1969/PRE1969_AUTRES_PF_T1_rocard.txt
+PRE1969_CENTRE_PF_T1_poher,présidentielle,1969,UDF / MoDem / Renaissance,CENTRE,profession de foi,T1_poher,3,6071,oui,pdf/PRE1969/PRE1969_CENTRE_PF_T1_poher.pdf,txt/PRE1969/PRE1969_CENTRE_PF_T1_poher.txt
+PRE1969_CENTRE_PF_T2_poher,présidentielle,1969,UDF / MoDem / Renaissance,CENTRE,profession de foi,T2_poher,4,2336,oui,pdf/PRE1969/PRE1969_CENTRE_PF_T2_poher.pdf,txt/PRE1969/PRE1969_CENTRE_PF_T2_poher.txt
+PRE1969_EXG_PF_T1_krivine,présidentielle,1969,Extrême gauche,EXG,profession de foi,T1_krivine,4,19244,oui,pdf/PRE1969/PRE1969_EXG_PF_T1_krivine.pdf,txt/PRE1969/PRE1969_EXG_PF_T1_krivine.txt
+PRE1969_PCF_PF_T1_duclos,présidentielle,1969,PCF,PCF,profession de foi,T1_duclos,4,12684,oui,pdf/PRE1969/PRE1969_PCF_PF_T1_duclos.pdf,txt/PRE1969/PRE1969_PCF_PF_T1_duclos.txt
+PRE1974_AUTRES_PF_T1_renouvin,présidentielle,1974,Autres,AUTRES,profession de foi,T1_renouvin,4,9154,oui,pdf/PRE1974/PRE1974_AUTRES_PF_T1_renouvin.pdf,txt/PRE1974/PRE1974_AUTRES_PF_T1_renouvin.txt
+PRE1974_LR_PF_T1_chaban-delmas,présidentielle,1974,RPR / UMP / LR,LR,profession de foi,T1_chaban delmas,4,12553,ocr,pdf/PRE1974/PRE1974_LR_PF_T1_chaban-delmas.pdf,txt/PRE1974/PRE1974_LR_PF_T1_chaban-delmas.txt
+PRE1974_PS_PF_T1_mitterrand,présidentielle,1974,PS,PS,profession de foi,T1_mitterrand,4,11294,oui,pdf/PRE1974/PRE1974_PS_PF_T1_mitterrand.pdf,txt/PRE1974/PRE1974_PS_PF_T1_mitterrand.txt
+PRE1974_PS_PF_T2_mitterrand,présidentielle,1974,PS,PS,profession de foi,T2_mitterrand,4,3159,oui,pdf/PRE1974/PRE1974_PS_PF_T2_mitterrand.pdf,txt/PRE1974/PRE1974_PS_PF_T2_mitterrand.txt
+PRE1974_RN_PF_T1_le-pen,présidentielle,1974,FN / RN,RN,profession de foi,T1_le pen,3,12395,oui,pdf/PRE1974/PRE1974_RN_PF_T1_le-pen.pdf,txt/PRE1974/PRE1974_RN_PF_T1_le-pen.txt
+LEG1978_ECO_PLAT_ecologie-78-plateforme,législatives,1978,Verts / EELV / Écologistes,ECO,plateforme,ecologie 78 plateforme,4,6,faible,pdf/LEG1978/LEG1978_ECO_PLAT_ecologie-78-plateforme.pdf,txt/LEG1978/LEG1978_ECO_PLAT_ecologie-78-plateforme.txt
+EUR1979_CENTRE_PROG_veil-agir-pour-la-france-en-europe,européennes,1979,UDF / MoDem / Renaissance,CENTRE,programme,veil agir pour la france en europe,4,9723,oui,pdf/EUR1979/EUR1979_CENTRE_PROG_veil-agir-pour-la-france-en-europe.pdf,txt/EUR1979/EUR1979_CENTRE_PROG_veil-agir-pour-la-france-en-europe.txt
+EUR1979_ECO_PF_europe-ecologie-normandie,européennes,1979,Verts / EELV / Écologistes,ECO,profession de foi,europe ecologie normandie,2,2,faible,pdf/EUR1979/EUR1979_ECO_PF_europe-ecologie-normandie.pdf,txt/EUR1979/EUR1979_ECO_PF_europe-ecologie-normandie.txt
+EUR1979_ECO_TRACT_ecologie-survie-europe-des-tricheurs,européennes,1979,Verts / EELV / Écologistes,ECO,tract,ecologie survie europe des tricheurs,2,2,faible,pdf/EUR1979/EUR1979_ECO_TRACT_ecologie-survie-europe-des-tricheurs.pdf,txt/EUR1979/EUR1979_ECO_TRACT_ecologie-survie-europe-des-tricheurs.txt
+EUR1979_ECO_TRACT_nord-ecologie-appel-candidats,européennes,1979,Verts / EELV / Écologistes,ECO,tract,nord ecologie appel candidats,2,2,faible,pdf/EUR1979/EUR1979_ECO_TRACT_nord-ecologie-appel-candidats.pdf,txt/EUR1979/EUR1979_ECO_TRACT_nord-ecologie-appel-candidats.txt
+EUR1979_PCF_TRACT_appel-23e-congres,européennes,1979,PCF,PCF,tract,appel 23e congres,2,5472,oui,pdf/EUR1979/EUR1979_PCF_TRACT_appel-23e-congres.pdf,txt/EUR1979/EUR1979_PCF_TRACT_appel-23e-congres.txt
+EUR1979_PS_PROG_projet-socialiste-pour-l-europe,européennes,1979,PS,PS,programme,projet socialiste pour l europe,48,106236,oui,pdf/EUR1979/EUR1979_PS_PROG_projet-socialiste-pour-l-europe.pdf,txt/EUR1979/EUR1979_PS_PROG_projet-socialiste-pour-l-europe.txt
+PRE1981_CENTRE_AFF_giscard-il-faut-un-president,présidentielle,1981,UDF / MoDem / Renaissance,CENTRE,affiche,giscard il faut un president,1,28,faible,pdf/PRE1981/PRE1981_CENTRE_AFF_giscard-il-faut-un-president.pdf,txt/PRE1981/PRE1981_CENTRE_AFF_giscard-il-faut-un-president.txt
+PRE1981_CENTRE_BILAN_giscard-l-etat-de-la-france,présidentielle,1981,UDF / MoDem / Renaissance,CENTRE,bilan,giscard l etat de la france,4,1820,oui,pdf/PRE1981/PRE1981_CENTRE_BILAN_giscard-l-etat-de-la-france.pdf,txt/PRE1981/PRE1981_CENTRE_BILAN_giscard-l-etat-de-la-france.txt
+PRE1981_CENTRE_PROG_giscard-dix-propositions,présidentielle,1981,UDF / MoDem / Renaissance,CENTRE,programme,giscard dix propositions,4,1257,oui,pdf/PRE1981/PRE1981_CENTRE_PROG_giscard-dix-propositions.pdf,txt/PRE1981/PRE1981_CENTRE_PROG_giscard-dix-propositions.txt
+PRE1981_CENTRE_PROG_giscard-histoire-de-france-1981-1988,présidentielle,1981,UDF / MoDem / Renaissance,CENTRE,programme,giscard histoire de france 1981 1988,36,13888,oui,pdf/PRE1981/PRE1981_CENTRE_PROG_giscard-histoire-de-france-1981-1988.pdf,txt/PRE1981/PRE1981_CENTRE_PROG_giscard-histoire-de-france-1981-1988.txt
+PRE1981_ECO_PF_T1_lalonde,présidentielle,1981,Verts / EELV / Écologistes,ECO,profession de foi,T1_lalonde,3,12268,ocr,pdf/PRE1981/PRE1981_ECO_PF_T1_lalonde.pdf,txt/PRE1981/PRE1981_ECO_PF_T1_lalonde.txt
+PRE1981_LR_PROG_chirac-des-idees-simples-et-de-bon-sens,présidentielle,1981,RPR / UMP / LR,LR,programme,chirac des idees simples et de bon sens,11,41951,oui,pdf/PRE1981/PRE1981_LR_PROG_chirac-des-idees-simples-et-de-bon-sens.pdf,txt/PRE1981/PRE1981_LR_PROG_chirac-des-idees-simples-et-de-bon-sens.txt
+PRE1981_PCF_TRACT_marchais-7-moyens-plein-emploi,présidentielle,1981,PCF,PCF,tract,marchais 7 moyens plein emploi,2,3348,oui,pdf/PRE1981/PRE1981_PCF_TRACT_marchais-7-moyens-plein-emploi.pdf,txt/PRE1981/PRE1981_PCF_TRACT_marchais-7-moyens-plein-emploi.txt
+PRE1981_PCF_TRACT_marchais-lettre-bretons-nucleaire,présidentielle,1981,PCF,PCF,tract,marchais lettre bretons nucleaire,2,12651,oui,pdf/PRE1981/PRE1981_PCF_TRACT_marchais-lettre-bretons-nucleaire.pdf,txt/PRE1981/PRE1981_PCF_TRACT_marchais-lettre-bretons-nucleaire.txt
+PRE1981_PS_PROG_manifeste-creteil-110-propositions,présidentielle,1981,PS,PS,programme,manifeste creteil 110 propositions,16,56030,oui,pdf/PRE1981/PRE1981_PS_PROG_manifeste-creteil-110-propositions.pdf,txt/PRE1981/PRE1981_PS_PROG_manifeste-creteil-110-propositions.txt
+EUR1984_ECO_PF_ere-entente-radicale-ecologiste,européennes,1984,Verts / EELV / Écologistes,ECO,profession de foi,ere entente radicale ecologiste,2,2,faible,pdf/EUR1984/EUR1984_ECO_PF_ere-entente-radicale-ecologiste.pdf,txt/EUR1984/EUR1984_ECO_PF_ere-entente-radicale-ecologiste.txt
+EUR1984_PS_MANIF_upsce-manifeste,européennes,1984,PS,PS,manifeste,upsce manifeste,36,66584,oui,pdf/EUR1984/EUR1984_PS_MANIF_upsce-manifeste.pdf,txt/EUR1984/EUR1984_PS_MANIF_upsce-manifeste.txt
+LEG1986_LR_TRACT_rpr-paris-le-rassemblement,législatives,1986,RPR / UMP / LR,LR,tract,rpr paris le rassemblement,3,11465,oui,pdf/LEG1986/LEG1986_LR_TRACT_rpr-paris-le-rassemblement.pdf,txt/LEG1986/LEG1986_LR_TRACT_rpr-paris-le-rassemblement.txt
+LEG1986_PS_PLAT_plate-forme-legislatives,législatives,1986,PS,PS,plateforme,plate forme legislatives,28,38201,oui,pdf/LEG1986/LEG1986_PS_PLAT_plate-forme-legislatives.pdf,txt/LEG1986/LEG1986_PS_PLAT_plate-forme-legislatives.txt
+PRE1988_CENTRE_PROG_barre-projet-pour-la-france,présidentielle,1988,UDF / MoDem / Renaissance,CENTRE,programme,barre projet pour la france,4,6163,oui,pdf/PRE1988/PRE1988_CENTRE_PROG_barre-projet-pour-la-france.pdf,txt/PRE1988/PRE1988_CENTRE_PROG_barre-projet-pour-la-france.txt
+PRE1988_ECO_TRACT_waechter-politique-change-de-visage,présidentielle,1988,Verts / EELV / Écologistes,ECO,tract,waechter politique change de visage,5,8,faible,pdf/PRE1988/PRE1988_ECO_TRACT_waechter-politique-change-de-visage.pdf,txt/PRE1988/PRE1988_ECO_TRACT_waechter-politique-change-de-visage.txt
+PRE1988_LR_PROG_chirac-une-ambition-pour-la-france,présidentielle,1988,RPR / UMP / LR,LR,programme,chirac une ambition pour la france,6,2660,oui,pdf/PRE1988/PRE1988_LR_PROG_chirac-une-ambition-pour-la-france.pdf,txt/PRE1988/PRE1988_LR_PROG_chirac-une-ambition-pour-la-france.txt
+PRE1988_PS_PROG_mitterrand-lettre-a-tous-les-francais,présidentielle,1988,PS,PS,programme,mitterrand lettre a tous les francais,56,118020,oui,pdf/PRE1988/PRE1988_PS_PROG_mitterrand-lettre-a-tous-les-francais.pdf,txt/PRE1988/PRE1988_PS_PROG_mitterrand-lettre-a-tous-les-francais.txt
+PRE1988_PS_PROJ_propositions-pour-la-france-convention,présidentielle,1988,PS,PS,projet,propositions pour la france convention,88,511025,oui,pdf/PRE1988/PRE1988_PS_PROJ_propositions-pour-la-france-convention.pdf,txt/PRE1988/PRE1988_PS_PROJ_propositions-pour-la-france-convention.txt
+PRE1988_PS_PROJ_propositions-pour-la-france-psinfo,présidentielle,1988,PS,PS,projet,propositions pour la france psinfo,40,66479,oui,pdf/PRE1988/PRE1988_PS_PROJ_propositions-pour-la-france-psinfo.pdf,txt/PRE1988/PRE1988_PS_PROJ_propositions-pour-la-france-psinfo.txt
+PRE1988_RN_PROG_lepen-appel-du-mont-saint-michel,présidentielle,1988,FN / RN,RN,programme,lepen appel du mont saint michel,8,11433,oui,pdf/PRE1988/PRE1988_RN_PROG_lepen-appel-du-mont-saint-michel.pdf,txt/PRE1988/PRE1988_RN_PROG_lepen-appel-du-mont-saint-michel.txt
+EUR1989_LR_TRACT_union-udf-rpr-chance-de-la-france,européennes,1989,RPR / UMP / LR,LR,tract,union udf rpr chance de la france,2,1244,oui,pdf/EUR1989/EUR1989_LR_TRACT_union-udf-rpr-chance-de-la-france.pdf,txt/EUR1989/EUR1989_LR_TRACT_union-udf-rpr-chance-de-la-france.txt
+EUR1989_PCF_TRACT_herzog-desarmement,européennes,1989,PCF,PCF,tract,herzog desarmement,2,2663,oui,pdf/EUR1989/EUR1989_PCF_TRACT_herzog-desarmement.pdf,txt/EUR1989/EUR1989_PCF_TRACT_herzog-desarmement.txt
+EUR1989_PS_MANIF_upsce-manifeste,européennes,1989,PS,PS,manifeste,upsce manifeste,52,65944,oui,pdf/EUR1989/EUR1989_PS_MANIF_upsce-manifeste.pdf,txt/EUR1989/EUR1989_PS_MANIF_upsce-manifeste.txt
+EUR1989_RN_TRACT_lepen-europe-des-patries,européennes,1989,FN / RN,RN,tract,lepen europe des patries,3,5412,oui,pdf/EUR1989/EUR1989_RN_TRACT_lepen-europe-des-patries.pdf,txt/EUR1989/EUR1989_RN_TRACT_lepen-europe-des-patries.txt
+LEG1993_ECO_PROG_verts-le-choix-de-la-vie,législatives,1993,Verts / EELV / Écologistes,ECO,programme,verts le choix de la vie,6,10,faible,pdf/LEG1993/LEG1993_ECO_PROG_verts-le-choix-de-la-vie.pdf,txt/LEG1993/LEG1993_ECO_PROG_verts-le-choix-de-la-vie.txt
+LEG1993_PS_PROG_contrat-pour-la-france-vendredi167,législatives,1993,PS,PS,programme,contrat pour la france vendredi167,8,33533,oui,pdf/LEG1993/LEG1993_PS_PROG_contrat-pour-la-france-vendredi167.pdf,txt/LEG1993/LEG1993_PS_PROG_contrat-pour-la-france-vendredi167.txt
+EUR1994_ECO_PROG,européennes,1994,Verts / EELV / Écologistes,ECO,programme,,35,182232,ocr,pdf/EUR1994/EUR1994_ECO_PROG.pdf,txt/EUR1994/EUR1994_ECO_PROG.txt
+EUR1994_LR_PROG,européennes,1994,RPR / UMP / LR,LR,programme,,12,30716,ocr,pdf/EUR1994/EUR1994_LR_PROG.pdf,txt/EUR1994/EUR1994_LR_PROG.txt
+EUR1994_PS_MANIF_pse-manifeste-rocard,européennes,1994,PS,PS,manifeste,pse manifeste rocard,20,41161,oui,pdf/EUR1994/EUR1994_PS_MANIF_pse-manifeste-rocard.pdf,txt/EUR1994/EUR1994_PS_MANIF_pse-manifeste-rocard.txt
+EUR1994_PS_PROG_changeons-l-europe-vendredi220,européennes,1994,PS,PS,programme,changeons l europe vendredi220,16,69896,oui,pdf/EUR1994/EUR1994_PS_PROG_changeons-l-europe-vendredi220.pdf,txt/EUR1994/EUR1994_PS_PROG_changeons-l-europe-vendredi220.txt
+PRE1995_ECO_PF_T1_voynet,présidentielle,1995,Verts / EELV / Écologistes,ECO,profession de foi,T1_voynet,4,6601,ocr,pdf/PRE1995/PRE1995_ECO_PF_T1_voynet.pdf,txt/PRE1995/PRE1995_ECO_PF_T1_voynet.txt
+PRE1995_LR_PF_T1_chirac,présidentielle,1995,RPR / UMP / LR,LR,profession de foi,T1_chirac,4,3613,ocr,pdf/PRE1995/PRE1995_LR_PF_T1_chirac.pdf,txt/PRE1995/PRE1995_LR_PF_T1_chirac.txt
+PRE1995_LR_PROG_balladur-croire-en-la-france,présidentielle,1995,RPR / UMP / LR,LR,programme,balladur croire en la france,5,4381,oui,pdf/PRE1995/PRE1995_LR_PROG_balladur-croire-en-la-france.pdf,txt/PRE1995/PRE1995_LR_PROG_balladur-croire-en-la-france.txt
+PRE1995_LR_PROG_balladur-projet-pour-les-francais,présidentielle,1995,RPR / UMP / LR,LR,programme,balladur projet pour les francais,8,7255,oui,pdf/PRE1995/PRE1995_LR_PROG_balladur-projet-pour-les-francais.pdf,txt/PRE1995/PRE1995_LR_PROG_balladur-projet-pour-les-francais.txt
+PRE1995_LR_PROG_chirac-la-france-pour-tous-brochure,présidentielle,1995,RPR / UMP / LR,LR,programme,chirac la france pour tous brochure,41,52477,oui,pdf/PRE1995/PRE1995_LR_PROG_chirac-la-france-pour-tous-brochure.pdf,txt/PRE1995/PRE1995_LR_PROG_chirac-la-france-pour-tous-brochure.txt
+PRE1995_PCF_PROG_hue-cartes-sur-table,présidentielle,1995,PCF,PCF,programme,hue cartes sur table,8,39010,oui,pdf/PRE1995/PRE1995_PCF_PROG_hue-cartes-sur-table.pdf,txt/PRE1995/PRE1995_PCF_PROG_hue-cartes-sur-table.txt
+PRE1995_PS_ARG_jospin-fiches-argumentaires,présidentielle,1995,PS,PS,argumentaire,jospin fiches argumentaires,60,50614,oui,pdf/PRE1995/PRE1995_PS_ARG_jospin-fiches-argumentaires.pdf,txt/PRE1995/PRE1995_PS_ARG_jospin-fiches-argumentaires.txt
+PRE1995_PS_PF_T1_jospin,présidentielle,1995,PS,PS,profession de foi,T1_jospin,4,8530,ocr,pdf/PRE1995/PRE1995_PS_PF_T1_jospin.pdf,txt/PRE1995/PRE1995_PS_PF_T1_jospin.txt
+PRE1995_PS_PROG_jospin-propositions-pour-la-france,présidentielle,1995,PS,PS,programme,jospin propositions pour la france,132,129016,oui,pdf/PRE1995/PRE1995_PS_PROG_jospin-propositions-pour-la-france.pdf,txt/PRE1995/PRE1995_PS_PROG_jospin-propositions-pour-la-france.txt
+LEG1997_PS_PROG,législatives,1997,PS,PS,programme,,10,35841,ocr,pdf/LEG1997/LEG1997_PS_PROG.pdf,txt/LEG1997/LEG1997_PS_PROG.txt
+LEG1997_PS_PROG_changeons-d-avenir-brochure,législatives,1997,PS,PS,programme,changeons d avenir brochure,16,35890,oui,pdf/LEG1997/LEG1997_PS_PROG_changeons-d-avenir-brochure.pdf,txt/LEG1997/LEG1997_PS_PROG_changeons-d-avenir-brochure.txt
+EUR1999_AUTRES_PROG_rpf,européennes,1999,Autres,AUTRES,programme,rpf,11,10285,ocr,pdf/EUR1999/EUR1999_AUTRES_PROG_rpf.pdf,txt/EUR1999/EUR1999_AUTRES_PROG_rpf.txt
+EUR1999_ECO_PROG,européennes,1999,Verts / EELV / Écologistes,ECO,programme,,5,15459,ocr,pdf/EUR1999/EUR1999_ECO_PROG.pdf,txt/EUR1999/EUR1999_ECO_PROG.txt
+EUR1999_PCF_MANIF_bouge-l-europe-manifeste-87,européennes,1999,PCF,PCF,manifeste,bouge l europe manifeste 87,9,16414,oui,pdf/EUR1999/EUR1999_PCF_MANIF_bouge-l-europe-manifeste-87.pdf,txt/EUR1999/EUR1999_PCF_MANIF_bouge-l-europe-manifeste-87.txt
+EUR1999_PCF_TRACT_bouge-l-europe-journal,européennes,1999,PCF,PCF,tract,bouge l europe journal,8,41934,oui,pdf/EUR1999/EUR1999_PCF_TRACT_bouge-l-europe-journal.pdf,txt/EUR1999/EUR1999_PCF_TRACT_bouge-l-europe-journal.txt
+EUR1999_PS_TRACT_avec-hollande-programme,européennes,1999,PS,PS,tract,avec hollande programme,4,2228,oui,pdf/EUR1999/EUR1999_PS_TRACT_avec-hollande-programme.pdf,txt/EUR1999/EUR1999_PS_TRACT_avec-hollande-programme.txt
+EUR1999_PS_TRACT_engagements-communs,européennes,1999,PS,PS,tract,engagements communs,4,6491,oui,pdf/EUR1999/EUR1999_PS_TRACT_engagements-communs.pdf,txt/EUR1999/EUR1999_PS_TRACT_engagements-communs.txt
+EUR1999_PS_TRACT_programme-construisons-notre-europe,européennes,1999,PS,PS,tract,programme construisons notre europe,2,6273,oui,pdf/EUR1999/EUR1999_PS_TRACT_programme-construisons-notre-europe.pdf,txt/EUR1999/EUR1999_PS_TRACT_programme-construisons-notre-europe.txt
+EUR1999_SOUV_TRACT_rpf-pasqua-villiers,européennes,1999,Souverainistes,SOUV,tract,rpf pasqua villiers,4,3892,oui,pdf/EUR1999/EUR1999_SOUV_TRACT_rpf-pasqua-villiers.pdf,txt/EUR1999/EUR1999_SOUV_TRACT_rpf-pasqua-villiers.txt
+LEG2002_LR_PROG,législatives,2002,RPR / UMP / LR,LR,programme,,4,17945,ocr,pdf/LEG2002/LEG2002_LR_PROG.pdf,txt/LEG2002/LEG2002_LR_PROG.txt
+LEG2002_PS_PROG,législatives,2002,PS,PS,programme,,17,47429,ocr,pdf/LEG2002/LEG2002_PS_PROG.pdf,txt/LEG2002/LEG2002_PS_PROG.txt
+LEG2002_RN_PROG_scan-cmp,législatives,2002,FN / RN,RN,programme,scan cmp,90,292844,ocr,pdf/LEG2002/LEG2002_RN_PROG_scan-cmp.pdf,txt/LEG2002/LEG2002_RN_PROG_scan-cmp.txt
+LEG2002_RN_PROG_texte,législatives,2002,FN / RN,RN,programme,texte,187,664080,oui,pdf/LEG2002/LEG2002_RN_PROG_texte.pdf,txt/LEG2002/LEG2002_RN_PROG_texte.txt
+PRE2002_CENTRE_PROG_bayrou-10-priorites,présidentielle,2002,UDF / MoDem / Renaissance,CENTRE,programme,bayrou 10 priorites,2,2995,oui,pdf/PRE2002/PRE2002_CENTRE_PROG_bayrou-10-priorites.pdf,txt/PRE2002/PRE2002_CENTRE_PROG_bayrou-10-priorites.txt
+PRE2002_CENTRE_PROG_bayrou-la-releve,présidentielle,2002,UDF / MoDem / Renaissance,CENTRE,programme,bayrou la releve,3,9799,oui,pdf/PRE2002/PRE2002_CENTRE_PROG_bayrou-la-releve.pdf,txt/PRE2002/PRE2002_CENTRE_PROG_bayrou-la-releve.txt
+PRE2002_LR_PF_T1_chirac,présidentielle,2002,RPR / UMP / LR,LR,profession de foi,T1_chirac,4,9654,ocr,pdf/PRE2002/PRE2002_LR_PF_T1_chirac.pdf,txt/PRE2002/PRE2002_LR_PF_T1_chirac.txt
+PRE2002_LR_PF_T2_chirac,présidentielle,2002,RPR / UMP / LR,LR,profession de foi,T2_chirac,4,7015,ocr,pdf/PRE2002/PRE2002_LR_PF_T2_chirac.pdf,txt/PRE2002/PRE2002_LR_PF_T2_chirac.txt
+PRE2002_PCF_PROG_hue-engagements-a-gauche,présidentielle,2002,PCF,PCF,programme,hue engagements a gauche,3,20714,oui,pdf/PRE2002/PRE2002_PCF_PROG_hue-engagements-a-gauche.pdf,txt/PRE2002/PRE2002_PCF_PROG_hue-engagements-a-gauche.txt
+PRE2002_PS_PF_T1_jospin,présidentielle,2002,PS,PS,profession de foi,T1_jospin,4,7248,ocr,pdf/PRE2002/PRE2002_PS_PF_T1_jospin.pdf,txt/PRE2002/PRE2002_PS_PF_T1_jospin.txt
+PRE2002_PS_PROG_jospin-je-m-engage,présidentielle,2002,PS,PS,programme,jospin je m engage,40,70051,oui,pdf/PRE2002/PRE2002_PS_PROG_jospin-je-m-engage.pdf,txt/PRE2002/PRE2002_PS_PROG_jospin-je-m-engage.txt
+PRE2002_RN_PF_T1_le-pen,présidentielle,2002,FN / RN,RN,profession de foi,T1_le pen,4,6229,ocr,pdf/PRE2002/PRE2002_RN_PF_T1_le-pen.pdf,txt/PRE2002/PRE2002_RN_PF_T1_le-pen.txt
+PRE2002_RN_PF_T2_le-pen,présidentielle,2002,FN / RN,RN,profession de foi,T2_le pen,4,3320,ocr,pdf/PRE2002/PRE2002_RN_PF_T2_le-pen.pdf,txt/PRE2002/PRE2002_RN_PF_T2_le-pen.txt
+EUR2004_CENTRE_PROG,européennes,2004,UDF / MoDem / Renaissance,CENTRE,programme,,38,90975,ocr,pdf/EUR2004/EUR2004_CENTRE_PROG.pdf,txt/EUR2004/EUR2004_CENTRE_PROG.txt
+EUR2004_ECO_MANIF_pve-manifeste-brochure,européennes,2004,Verts / EELV / Écologistes,ECO,manifeste,pve manifeste brochure,5,8,faible,pdf/EUR2004/EUR2004_ECO_MANIF_pve-manifeste-brochure.pdf,txt/EUR2004/EUR2004_ECO_MANIF_pve-manifeste-brochure.txt
+EUR2004_ECO_MANIF_pve-manifeste-web,européennes,2004,Verts / EELV / Écologistes,ECO,manifeste,pve manifeste web,5,14745,oui,pdf/EUR2004/EUR2004_ECO_MANIF_pve-manifeste-web.pdf,txt/EUR2004/EUR2004_ECO_MANIF_pve-manifeste-web.txt
+EUR2004_ECO_PROG,européennes,2004,Verts / EELV / Écologistes,ECO,programme,,7,39946,ocr,pdf/EUR2004/EUR2004_ECO_PROG.pdf,txt/EUR2004/EUR2004_ECO_PROG.txt
+EUR2004_EXG_PROG_lcr,européennes,2004,Extrême gauche,EXG,programme,lcr,35,62026,ocr,pdf/EUR2004/EUR2004_EXG_PROG_lcr.pdf,txt/EUR2004/EUR2004_EXG_PROG_lcr.txt
+EUR2004_PS_PROG,européennes,2004,PS,PS,programme,,13,52094,oui,pdf/EUR2004/EUR2004_PS_PROG.pdf,txt/EUR2004/EUR2004_PS_PROG.txt
+EUR2004_RN_TRACT_marine-le-pen-faites-vous-respecter,européennes,2004,FN / RN,RN,tract,marine le pen faites vous respecter,3,10059,oui,pdf/EUR2004/EUR2004_RN_TRACT_marine-le-pen-faites-vous-respecter.pdf,txt/EUR2004/EUR2004_RN_TRACT_marine-le-pen-faites-vous-respecter.txt
+HORS2005_LR_CONV_biblio,hors élection,2005,RPR / UMP / LR,LR,convention / document thématique,biblio,3,6244,oui,pdf/HORS/HORS2005_LR_CONV_biblio.pdf,txt/HORS/HORS2005_LR_CONV_biblio.txt
+HORS2005_LR_CONV_chap1-energie-transport,hors élection,2005,RPR / UMP / LR,LR,convention / document thématique,chap1 energie transport,19,52886,oui,pdf/HORS/HORS2005_LR_CONV_chap1-energie-transport.pdf,txt/HORS/HORS2005_LR_CONV_chap1-energie-transport.txt
+HORS2005_LR_CONV_chap2-nature,hors élection,2005,RPR / UMP / LR,LR,convention / document thématique,chap2 nature,16,46589,oui,pdf/HORS/HORS2005_LR_CONV_chap2-nature.pdf,txt/HORS/HORS2005_LR_CONV_chap2-nature.txt
+HORS2005_LR_CONV_chap3-sante,hors élection,2005,RPR / UMP / LR,LR,convention / document thématique,chap3 sante,16,49581,oui,pdf/HORS/HORS2005_LR_CONV_chap3-sante.pdf,txt/HORS/HORS2005_LR_CONV_chap3-sante.txt
+HORS2005_LR_CONV_chap4-global,hors élection,2005,RPR / UMP / LR,LR,convention / document thématique,chap4 global,18,56176,oui,pdf/HORS/HORS2005_LR_CONV_chap4-global.pdf,txt/HORS/HORS2005_LR_CONV_chap4-global.txt
+HORS2005_LR_CONV_intro,hors élection,2005,RPR / UMP / LR,LR,convention / document thématique,intro,17,51422,oui,pdf/HORS/HORS2005_LR_CONV_intro.pdf,txt/HORS/HORS2005_LR_CONV_intro.txt
+HORS2006_EXG_MANIF_lcr-manifeste,hors élection,2006,Extrême gauche,EXG,manifeste,lcr manifeste,101,296874,oui,pdf/HORS/HORS2006_EXG_MANIF_lcr-manifeste.pdf,txt/HORS/HORS2006_EXG_MANIF_lcr-manifeste.txt
+LEG2007_LR_PROG,législatives,2007,RPR / UMP / LR,LR,programme,,70,270182,oui,pdf/LEG2007/LEG2007_LR_PROG.pdf,txt/LEG2007/LEG2007_LR_PROG.txt
+LEG2007_PS_PROJ,législatives,2007,PS,PS,projet,,35,103479,oui,pdf/LEG2007/LEG2007_PS_PROJ.pdf,txt/LEG2007/LEG2007_PS_PROJ.txt
+PRE2007_AUTRES_PROG_villiers-cinqans,présidentielle,2007,Autres,AUTRES,programme,villiers cinqans,24,38419,oui,pdf/PRE2007/PRE2007_AUTRES_PROG_villiers-cinqans.pdf,txt/PRE2007/PRE2007_AUTRES_PROG_villiers-cinqans.txt
+PRE2007_AUTRES_PROG_villiers-projet,présidentielle,2007,Autres,AUTRES,programme,villiers projet,28,150862,oui,pdf/PRE2007/PRE2007_AUTRES_PROG_villiers-projet.pdf,txt/PRE2007/PRE2007_AUTRES_PROG_villiers-projet.txt
+PRE2007_CENTRE_PROG,présidentielle,2007,UDF / MoDem / Renaissance,CENTRE,programme,,20,51847,oui,pdf/PRE2007/PRE2007_CENTRE_PROG.pdf,txt/PRE2007/PRE2007_CENTRE_PROG.txt
+PRE2007_ECO_PROG,présidentielle,2007,Verts / EELV / Écologistes,ECO,programme,,8,17807,oui,pdf/PRE2007/PRE2007_ECO_PROG.pdf,txt/PRE2007/PRE2007_ECO_PROG.txt
+PRE2007_ECO_PROJ,présidentielle,2007,Verts / EELV / Écologistes,ECO,projet,,47,288471,oui,pdf/PRE2007/PRE2007_ECO_PROJ.pdf,txt/PRE2007/PRE2007_ECO_PROJ.txt
+PRE2007_LR_PROG,présidentielle,2007,RPR / UMP / LR,LR,programme,,8,38155,oui,pdf/PRE2007/PRE2007_LR_PROG.pdf,txt/PRE2007/PRE2007_LR_PROG.txt
+PRE2007_LR_TRACT_injustices,présidentielle,2007,RPR / UMP / LR,LR,tract,injustices,3,3304,ocr,pdf/PRE2007/PRE2007_LR_TRACT_injustices.pdf,txt/PRE2007/PRE2007_LR_TRACT_injustices.txt
+PRE2007_PCF_PROG,présidentielle,2007,PCF,PCF,programme,,45,91781,oui,pdf/PRE2007/PRE2007_PCF_PROG.pdf,txt/PRE2007/PRE2007_PCF_PROG.txt
+PRE2007_PCF_TRACT_zenith,présidentielle,2007,PCF,PCF,tract,zenith,4,11297,ocr,pdf/PRE2007/PRE2007_PCF_TRACT_zenith.pdf,txt/PRE2007/PRE2007_PCF_TRACT_zenith.txt
+PRE2007_PS_PF_T1_royal,présidentielle,2007,PS,PS,profession de foi,T1_royal,4,4530,ocr,pdf/PRE2007/PRE2007_PS_PF_T1_royal.pdf,txt/PRE2007/PRE2007_PS_PF_T1_royal.txt
+PRE2007_PS_PF_T2_royal,présidentielle,2007,PS,PS,profession de foi,T2_royal,4,3963,ocr,pdf/PRE2007/PRE2007_PS_PF_T2_royal.pdf,txt/PRE2007/PRE2007_PS_PF_T2_royal.txt
+PRE2007_PS_PROG,présidentielle,2007,PS,PS,programme,,26,42532,oui,pdf/PRE2007/PRE2007_PS_PROG.pdf,txt/PRE2007/PRE2007_PS_PROG.txt
+PRE2007_PS_TRACT_pacte,présidentielle,2007,PS,PS,tract,pacte,3,10377,ocr,pdf/PRE2007/PRE2007_PS_TRACT_pacte.pdf,txt/PRE2007/PRE2007_PS_TRACT_pacte.txt
+PRE2007_RN_PROG,présidentielle,2007,FN / RN,RN,programme,,72,188033,oui,pdf/PRE2007/PRE2007_RN_PROG.pdf,txt/PRE2007/PRE2007_RN_PROG.txt
+EUR2009_CENTRE_PROG,européennes,2009,UDF / MoDem / Renaissance,CENTRE,programme,,8,18699,oui,pdf/EUR2009/EUR2009_CENTRE_PROG.pdf,txt/EUR2009/EUR2009_CENTRE_PROG.txt
+EUR2009_ECO_PROG,européennes,2009,Verts / EELV / Écologistes,ECO,programme,,68,101141,oui,pdf/EUR2009/EUR2009_ECO_PROG.pdf,txt/EUR2009/EUR2009_ECO_PROG.txt
+EUR2009_LR_PROG,européennes,2009,RPR / UMP / LR,LR,programme,,34,58177,oui,pdf/EUR2009/EUR2009_LR_PROG.pdf,txt/EUR2009/EUR2009_LR_PROG.txt
+EUR2009_RN_PROG,européennes,2009,FN / RN,RN,programme,,4,13579,oui,pdf/EUR2009/EUR2009_RN_PROG.pdf,txt/EUR2009/EUR2009_RN_PROG.txt
+PRE2012_AUTRES_PF_T1_cheminade,présidentielle,2012,Autres,AUTRES,profession de foi,T1_cheminade,4,12627,oui,pdf/PRE2012/PRE2012_AUTRES_PF_T1_cheminade.pdf,txt/PRE2012/PRE2012_AUTRES_PF_T1_cheminade.txt
+PRE2012_AUTRES_PF_T1_dupont-aignan,présidentielle,2012,Autres,AUTRES,profession de foi,T1_dupont aignan,3,5041,oui,pdf/PRE2012/PRE2012_AUTRES_PF_T1_dupont-aignan.pdf,txt/PRE2012/PRE2012_AUTRES_PF_T1_dupont-aignan.txt
+PRE2012_CENTRE_PF_T1_bayrou,présidentielle,2012,UDF / MoDem / Renaissance,CENTRE,profession de foi,T1_bayrou,3,11413,oui,pdf/PRE2012/PRE2012_CENTRE_PF_T1_bayrou.pdf,txt/PRE2012/PRE2012_CENTRE_PF_T1_bayrou.txt
+PRE2012_CENTRE_PROG,présidentielle,2012,UDF / MoDem / Renaissance,CENTRE,programme,,17,64207,oui,pdf/PRE2012/PRE2012_CENTRE_PROG.pdf,txt/PRE2012/PRE2012_CENTRE_PROG.txt
+PRE2012_ECO_PF_T1_joly,présidentielle,2012,Verts / EELV / Écologistes,ECO,profession de foi,T1_joly,3,3327,oui,pdf/PRE2012/PRE2012_ECO_PF_T1_joly.pdf,txt/PRE2012/PRE2012_ECO_PF_T1_joly.txt
+PRE2012_ECO_PROG,présidentielle,2012,Verts / EELV / Écologistes,ECO,programme,,68,77050,oui,pdf/PRE2012/PRE2012_ECO_PROG.pdf,txt/PRE2012/PRE2012_ECO_PROG.txt
+PRE2012_EXG_PF_T1_arthaud,présidentielle,2012,Extrême gauche,EXG,profession de foi,T1_arthaud,4,15969,oui,pdf/PRE2012/PRE2012_EXG_PF_T1_arthaud.pdf,txt/PRE2012/PRE2012_EXG_PF_T1_arthaud.txt
+PRE2012_EXG_PF_T1_poutou,présidentielle,2012,Extrême gauche,EXG,profession de foi,T1_poutou,4,9516,oui,pdf/PRE2012/PRE2012_EXG_PF_T1_poutou.pdf,txt/PRE2012/PRE2012_EXG_PF_T1_poutou.txt
+PRE2012_LFI_PF_T1_melenchon,présidentielle,2012,Front de gauche / LFI,LFI,profession de foi,T1_melenchon,3,7519,oui,pdf/PRE2012/PRE2012_LFI_PF_T1_melenchon.pdf,txt/PRE2012/PRE2012_LFI_PF_T1_melenchon.txt
+PRE2012_LFI_PROG,présidentielle,2012,Front de gauche / LFI,LFI,programme,,35,140421,oui,pdf/PRE2012/PRE2012_LFI_PROG.pdf,txt/PRE2012/PRE2012_LFI_PROG.txt
+PRE2012_LR_PF_T1_sarkozy,présidentielle,2012,RPR / UMP / LR,LR,profession de foi,T1_sarkozy,3,10243,oui,pdf/PRE2012/PRE2012_LR_PF_T1_sarkozy.pdf,txt/PRE2012/PRE2012_LR_PF_T1_sarkozy.txt
+PRE2012_LR_PF_T2_sarkozy,présidentielle,2012,RPR / UMP / LR,LR,profession de foi,T2_sarkozy,4,11583,ocr,pdf/PRE2012/PRE2012_LR_PF_T2_sarkozy.pdf,txt/PRE2012/PRE2012_LR_PF_T2_sarkozy.txt
+PRE2012_LR_PROG,présidentielle,2012,RPR / UMP / LR,LR,programme,,44,98728,oui,pdf/PRE2012/PRE2012_LR_PROG.pdf,txt/PRE2012/PRE2012_LR_PROG.txt
+PRE2012_PS_PF_T1_hollande,présidentielle,2012,PS,PS,profession de foi,T1_hollande,3,10137,ocr,pdf/PRE2012/PRE2012_PS_PF_T1_hollande.pdf,txt/PRE2012/PRE2012_PS_PF_T1_hollande.txt
+PRE2012_PS_PF_T2_hollande,présidentielle,2012,PS,PS,profession de foi,T2_hollande,4,4782,ocr,pdf/PRE2012/PRE2012_PS_PF_T2_hollande.pdf,txt/PRE2012/PRE2012_PS_PF_T2_hollande.txt
+PRE2012_PS_PROG,présidentielle,2012,PS,PS,programme,,23,35386,oui,pdf/PRE2012/PRE2012_PS_PROG.pdf,txt/PRE2012/PRE2012_PS_PROG.txt
+PRE2012_PS_PROJ,présidentielle,2012,PS,PS,projet,,27,110056,oui,pdf/PRE2012/PRE2012_PS_PROJ.pdf,txt/PRE2012/PRE2012_PS_PROJ.txt
+PRE2012_RN_PF_T1_le-pen,présidentielle,2012,FN / RN,RN,profession de foi,T1_le pen,3,6253,oui,pdf/PRE2012/PRE2012_RN_PF_T1_le-pen.pdf,txt/PRE2012/PRE2012_RN_PF_T1_le-pen.txt
+PRE2012_RN_PROG,présidentielle,2012,FN / RN,RN,programme,,16,43881,oui,pdf/PRE2012/PRE2012_RN_PROG.pdf,txt/PRE2012/PRE2012_RN_PROG.txt
+EUR2014_CENTRE_PROG,européennes,2014,UDF / MoDem / Renaissance,CENTRE,programme,,14,26450,oui,pdf/EUR2014/EUR2014_CENTRE_PROG.pdf,txt/EUR2014/EUR2014_CENTRE_PROG.txt
+EUR2014_ECO_PROG,européennes,2014,Verts / EELV / Écologistes,ECO,programme,,84,166791,oui,pdf/EUR2014/EUR2014_ECO_PROG.pdf,txt/EUR2014/EUR2014_ECO_PROG.txt
+EUR2014_LFI_PROG,européennes,2014,Front de gauche / LFI,LFI,programme,,19,46406,oui,pdf/EUR2014/EUR2014_LFI_PROG.pdf,txt/EUR2014/EUR2014_LFI_PROG.txt
+EUR2014_LR_PROG,européennes,2014,RPR / UMP / LR,LR,programme,,12,30779,oui,pdf/EUR2014/EUR2014_LR_PROG.pdf,txt/EUR2014/EUR2014_LR_PROG.txt
+EUR2014_PS_ARG,européennes,2014,PS,PS,argumentaire,,170,350829,oui,pdf/EUR2014/EUR2014_PS_ARG.pdf,txt/EUR2014/EUR2014_PS_ARG.txt
+HORS2016_LR_PROJ_projet-2017,hors élection,2016,RPR / UMP / LR,LR,projet,projet 2017,374,711947,oui,pdf/HORS/HORS2016_LR_PROJ_projet-2017.pdf,txt/HORS/HORS2016_LR_PROJ_projet-2017.txt
+LEG2017_LR_PLAT,législatives,2017,RPR / UMP / LR,LR,plateforme,,17,33446,oui,pdf/LEG2017/LEG2017_LR_PLAT.pdf,txt/LEG2017/LEG2017_LR_PLAT.txt
+LEG2017_PS_PLAT,législatives,2017,PS,PS,plateforme,,3,9574,oui,pdf/LEG2017/LEG2017_PS_PLAT.pdf,txt/LEG2017/LEG2017_PS_PLAT.txt
+PRIM2017_PS_PROG,primaire,2017,PS,PS,programme,,44,92477,oui,pdf/PRIM2017/PRIM2017_PS_PROG.pdf,txt/PRIM2017/PRIM2017_PS_PROG.txt
+PRE2017_AUTRES_PF_T1_asselineau,présidentielle,2017,Autres,AUTRES,profession de foi,T1_asselineau,2,15723,oui,pdf/PRE2017/PRE2017_AUTRES_PF_T1_asselineau.pdf,txt/PRE2017/PRE2017_AUTRES_PF_T1_asselineau.txt
+PRE2017_AUTRES_PF_T1_cheminade,présidentielle,2017,Autres,AUTRES,profession de foi,T1_cheminade,2,12705,oui,pdf/PRE2017/PRE2017_AUTRES_PF_T1_cheminade.pdf,txt/PRE2017/PRE2017_AUTRES_PF_T1_cheminade.txt
+PRE2017_AUTRES_PF_T1_dupont-aignan,présidentielle,2017,Autres,AUTRES,profession de foi,T1_dupont aignan,4,0,faible,pdf/PRE2017/PRE2017_AUTRES_PF_T1_dupont-aignan.pdf,txt/PRE2017/PRE2017_AUTRES_PF_T1_dupont-aignan.txt
+PRE2017_AUTRES_PF_T1_lassalle,présidentielle,2017,Autres,AUTRES,profession de foi,T1_lassalle,4,10608,oui,pdf/PRE2017/PRE2017_AUTRES_PF_T1_lassalle.pdf,txt/PRE2017/PRE2017_AUTRES_PF_T1_lassalle.txt
+PRE2017_AUTRES_PROG_asselineau,présidentielle,2017,Autres,AUTRES,programme,asselineau,104,100096,ocr,pdf/PRE2017/PRE2017_AUTRES_PROG_asselineau.pdf,txt/PRE2017/PRE2017_AUTRES_PROG_asselineau.txt
+PRE2017_AUTRES_PROG_dupont-aignan,présidentielle,2017,Autres,AUTRES,programme,dupont aignan,181,770987,oui,pdf/PRE2017/PRE2017_AUTRES_PROG_dupont-aignan.pdf,txt/PRE2017/PRE2017_AUTRES_PROG_dupont-aignan.txt
+PRE2017_AUTRES_PROG_lassalle,présidentielle,2017,Autres,AUTRES,programme,lassalle,19,36127,oui,pdf/PRE2017/PRE2017_AUTRES_PROG_lassalle.pdf,txt/PRE2017/PRE2017_AUTRES_PROG_lassalle.txt
+PRE2017_CENTRE_PF_T1_macron,présidentielle,2017,UDF / MoDem / Renaissance,CENTRE,profession de foi,T1_macron,4,0,faible,pdf/PRE2017/PRE2017_CENTRE_PF_T1_macron.pdf,txt/PRE2017/PRE2017_CENTRE_PF_T1_macron.txt
+PRE2017_CENTRE_PF_T2_macron,présidentielle,2017,UDF / MoDem / Renaissance,CENTRE,profession de foi,T2_macron,4,8182,oui,pdf/PRE2017/PRE2017_CENTRE_PF_T2_macron.pdf,txt/PRE2017/PRE2017_CENTRE_PF_T2_macron.txt
+PRE2017_CENTRE_PROG,présidentielle,2017,UDF / MoDem / Renaissance,CENTRE,programme,,17,49742,oui,pdf/PRE2017/PRE2017_CENTRE_PROG.pdf,txt/PRE2017/PRE2017_CENTRE_PROG.txt
+PRE2017_ECO_AUTRE,présidentielle,2017,Verts / EELV / Écologistes,ECO,autre,,12,23387,oui,pdf/PRE2017/PRE2017_ECO_AUTRE.pdf,txt/PRE2017/PRE2017_ECO_AUTRE.txt
+PRE2017_EXG_PF_T1_arthaud,présidentielle,2017,Extrême gauche,EXG,profession de foi,T1_arthaud,4,9305,oui,pdf/PRE2017/PRE2017_EXG_PF_T1_arthaud.pdf,txt/PRE2017/PRE2017_EXG_PF_T1_arthaud.txt
+PRE2017_EXG_PF_T1_poutou,présidentielle,2017,Extrême gauche,EXG,profession de foi,T1_poutou,4,10981,oui,pdf/PRE2017/PRE2017_EXG_PF_T1_poutou.pdf,txt/PRE2017/PRE2017_EXG_PF_T1_poutou.txt
+PRE2017_EXG_PROG_poutou,présidentielle,2017,Extrême gauche,EXG,programme,poutou,48,97573,oui,pdf/PRE2017/PRE2017_EXG_PROG_poutou.pdf,txt/PRE2017/PRE2017_EXG_PROG_poutou.txt
+PRE2017_LFI_PF_T1_melenchon,présidentielle,2017,Front de gauche / LFI,LFI,profession de foi,T1_melenchon,4,0,faible,pdf/PRE2017/PRE2017_LFI_PF_T1_melenchon.pdf,txt/PRE2017/PRE2017_LFI_PF_T1_melenchon.txt
+PRE2017_LFI_PROG,présidentielle,2017,Front de gauche / LFI,LFI,programme,,130,154672,oui,pdf/PRE2017/PRE2017_LFI_PROG.pdf,txt/PRE2017/PRE2017_LFI_PROG.txt
+PRE2017_LR_PF_T1_fillon,présidentielle,2017,RPR / UMP / LR,LR,profession de foi,T1_fillon,4,8142,oui,pdf/PRE2017/PRE2017_LR_PF_T1_fillon.pdf,txt/PRE2017/PRE2017_LR_PF_T1_fillon.txt
+PRE2017_LR_PROG,présidentielle,2017,RPR / UMP / LR,LR,programme,,100,228957,oui,pdf/PRE2017/PRE2017_LR_PROG.pdf,txt/PRE2017/PRE2017_LR_PROG.txt
+PRE2017_PS_PF_T1_hamon,présidentielle,2017,PS,PS,profession de foi,T1_hamon,3,0,faible,pdf/PRE2017/PRE2017_PS_PF_T1_hamon.pdf,txt/PRE2017/PRE2017_PS_PF_T1_hamon.txt
+PRE2017_PS_PROG,présidentielle,2017,PS,PS,programme,,40,60682,oui,pdf/PRE2017/PRE2017_PS_PROG.pdf,txt/PRE2017/PRE2017_PS_PROG.txt
+PRE2017_RN_PF_T1_le-pen,présidentielle,2017,FN / RN,RN,profession de foi,T1_le pen,4,9705,oui,pdf/PRE2017/PRE2017_RN_PF_T1_le-pen.pdf,txt/PRE2017/PRE2017_RN_PF_T1_le-pen.txt
+PRE2017_RN_PF_T2_le-pen,présidentielle,2017,FN / RN,RN,profession de foi,T2_le pen,4,8730,oui,pdf/PRE2017/PRE2017_RN_PF_T2_le-pen.pdf,txt/PRE2017/PRE2017_RN_PF_T2_le-pen.txt
+PRE2017_RN_PROG,présidentielle,2017,FN / RN,RN,programme,,24,37620,oui,pdf/PRE2017/PRE2017_RN_PROG.pdf,txt/PRE2017/PRE2017_RN_PROG.txt
+EUR2019_AUTRES_MANIF_debout-la-france,européennes,2019,Autres,AUTRES,manifeste,debout la france,7,17900,oui,pdf/EUR2019/EUR2019_AUTRES_MANIF_debout-la-france.pdf,txt/EUR2019/EUR2019_AUTRES_MANIF_debout-la-france.txt
+EUR2019_AUTRES_PF_a-voix-egales,européennes,2019,Autres,AUTRES,profession de foi,a voix egales,1,2060,oui,pdf/EUR2019/EUR2019_AUTRES_PF_a-voix-egales.pdf,txt/EUR2019/EUR2019_AUTRES_PF_a-voix-egales.txt
+EUR2019_AUTRES_PF_alliance-jaune,européennes,2019,Autres,AUTRES,profession de foi,alliance jaune,2,5748,oui,pdf/EUR2019/EUR2019_AUTRES_PF_alliance-jaune.pdf,txt/EUR2019/EUR2019_AUTRES_PF_alliance-jaune.txt
+EUR2019_AUTRES_PF_esperanto,européennes,2019,Autres,AUTRES,profession de foi,esperanto,2,2839,oui,pdf/EUR2019/EUR2019_AUTRES_PF_esperanto.pdf,txt/EUR2019/EUR2019_AUTRES_PF_esperanto.txt
+EUR2019_AUTRES_PF_france-royale,européennes,2019,Autres,AUTRES,profession de foi,france royale,2,3928,oui,pdf/EUR2019/EUR2019_AUTRES_PF_france-royale.pdf,txt/EUR2019/EUR2019_AUTRES_PF_france-royale.txt
+EUR2019_AUTRES_PF_ligne-claire,européennes,2019,Autres,AUTRES,profession de foi,ligne claire,1,1939,oui,pdf/EUR2019/EUR2019_AUTRES_PF_ligne-claire.pdf,txt/EUR2019/EUR2019_AUTRES_PF_ligne-claire.txt
+EUR2019_AUTRES_PF_liste-reconquete,européennes,2019,Autres,AUTRES,profession de foi,liste reconquete,2,4407,oui,pdf/EUR2019/EUR2019_AUTRES_PF_liste-reconquete.pdf,txt/EUR2019/EUR2019_AUTRES_PF_liste-reconquete.txt
+EUR2019_AUTRES_PF_neutre-et-actif,européennes,2019,Autres,AUTRES,profession de foi,neutre et actif,1,239,ocr,pdf/EUR2019/EUR2019_AUTRES_PF_neutre-et-actif.pdf,txt/EUR2019/EUR2019_AUTRES_PF_neutre-et-actif.txt
+EUR2019_AUTRES_PF_oublies-de-l-europe,européennes,2019,Autres,AUTRES,profession de foi,oublies de l europe,2,4825,oui,pdf/EUR2019/EUR2019_AUTRES_PF_oublies-de-l-europe.pdf,txt/EUR2019/EUR2019_AUTRES_PF_oublies-de-l-europe.txt
+EUR2019_AUTRES_PF_pace,européennes,2019,Autres,AUTRES,profession de foi,pace,2,4232,oui,pdf/EUR2019/EUR2019_AUTRES_PF_pace.pdf,txt/EUR2019/EUR2019_AUTRES_PF_pace.txt
+EUR2019_AUTRES_PF_parti-animaliste,européennes,2019,Autres,AUTRES,profession de foi,parti animaliste,2,3304,oui,pdf/EUR2019/EUR2019_AUTRES_PF_parti-animaliste.pdf,txt/EUR2019/EUR2019_AUTRES_PF_parti-animaliste.txt
+EUR2019_AUTRES_PF_parti-federaliste,européennes,2019,Autres,AUTRES,profession de foi,parti federaliste,2,4979,oui,pdf/EUR2019/EUR2019_AUTRES_PF_parti-federaliste.pdf,txt/EUR2019/EUR2019_AUTRES_PF_parti-federaliste.txt
+EUR2019_AUTRES_PF_udmf,européennes,2019,Autres,AUTRES,profession de foi,udmf,1,2331,oui,pdf/EUR2019/EUR2019_AUTRES_PF_udmf.pdf,txt/EUR2019/EUR2019_AUTRES_PF_udmf.txt
+EUR2019_AUTRES_PROG_allons-enfants,européennes,2019,Autres,AUTRES,programme,allons enfants,36,43454,oui,pdf/EUR2019/EUR2019_AUTRES_PROG_allons-enfants.pdf,txt/EUR2019/EUR2019_AUTRES_PROG_allons-enfants.txt
+EUR2019_AUTRES_PROG_les-patriotes,européennes,2019,Autres,AUTRES,programme,les patriotes,10,8654,oui,pdf/EUR2019/EUR2019_AUTRES_PROG_les-patriotes.pdf,txt/EUR2019/EUR2019_AUTRES_PROG_les-patriotes.txt
+EUR2019_CENTRE_PF_renaissance,européennes,2019,UDF / MoDem / Renaissance,CENTRE,profession de foi,renaissance,2,5291,oui,pdf/EUR2019/EUR2019_CENTRE_PF_renaissance.pdf,txt/EUR2019/EUR2019_CENTRE_PF_renaissance.txt
+EUR2019_CENTRE_PF_udi,européennes,2019,UDF / MoDem / Renaissance,CENTRE,profession de foi,udi,2,8191,oui,pdf/EUR2019/EUR2019_CENTRE_PF_udi.pdf,txt/EUR2019/EUR2019_CENTRE_PF_udi.txt
+EUR2019_CENTRE_PROG_renaissance,européennes,2019,UDF / MoDem / Renaissance,CENTRE,programme,renaissance,17,34871,oui,pdf/EUR2019/EUR2019_CENTRE_PROG_renaissance.pdf,txt/EUR2019/EUR2019_CENTRE_PROG_renaissance.txt
+EUR2019_CENTRE_PROG_udi,européennes,2019,UDF / MoDem / Renaissance,CENTRE,programme,udi,20,39070,oui,pdf/EUR2019/EUR2019_CENTRE_PROG_udi.pdf,txt/EUR2019/EUR2019_CENTRE_PROG_udi.txt
+EUR2019_ECO_PF_eelv,européennes,2019,Verts / EELV / Écologistes,ECO,profession de foi,eelv,2,8563,oui,pdf/EUR2019/EUR2019_ECO_PF_eelv.pdf,txt/EUR2019/EUR2019_ECO_PF_eelv.txt
+EUR2019_ECO_PF_urgence-ecologie,européennes,2019,Verts / EELV / Écologistes,ECO,profession de foi,urgence ecologie,2,4537,oui,pdf/EUR2019/EUR2019_ECO_PF_urgence-ecologie.pdf,txt/EUR2019/EUR2019_ECO_PF_urgence-ecologie.txt
+EUR2019_ECO_PROG_eelv,européennes,2019,Verts / EELV / Écologistes,ECO,programme,eelv,13,39749,oui,pdf/EUR2019/EUR2019_ECO_PROG_eelv.pdf,txt/EUR2019/EUR2019_ECO_PROG_eelv.txt
+EUR2019_ECO_PROG_urgence-ecologie,européennes,2019,Verts / EELV / Écologistes,ECO,programme,urgence ecologie,23,38650,oui,pdf/EUR2019/EUR2019_ECO_PROG_urgence-ecologie.pdf,txt/EUR2019/EUR2019_ECO_PROG_urgence-ecologie.txt
+EUR2019_EXG_PF_democratie-representative,européennes,2019,Extrême gauche,EXG,profession de foi,democratie representative,2,5405,oui,pdf/EUR2019/EUR2019_EXG_PF_democratie-representative.pdf,txt/EUR2019/EUR2019_EXG_PF_democratie-representative.txt
+EUR2019_EXG_PF_lutte-ouvriere,européennes,2019,Extrême gauche,EXG,profession de foi,lutte ouvriere,2,9026,oui,pdf/EUR2019/EUR2019_EXG_PF_lutte-ouvriere.pdf,txt/EUR2019/EUR2019_EXG_PF_lutte-ouvriere.txt
+EUR2019_EXG_PROG_lutte-ouvriere,européennes,2019,Extrême gauche,EXG,programme,lutte ouvriere,40,62656,oui,pdf/EUR2019/EUR2019_EXG_PROG_lutte-ouvriere.pdf,txt/EUR2019/EUR2019_EXG_PROG_lutte-ouvriere.txt
+EUR2019_LFI_PF_lfi,européennes,2019,Front de gauche / LFI,LFI,profession de foi,lfi,2,4370,oui,pdf/EUR2019/EUR2019_LFI_PF_lfi.pdf,txt/EUR2019/EUR2019_LFI_PF_lfi.txt
+EUR2019_LFI_PROG,européennes,2019,Front de gauche / LFI,LFI,programme,,36,72875,oui,pdf/EUR2019/EUR2019_LFI_PROG.pdf,txt/EUR2019/EUR2019_LFI_PROG.txt
+EUR2019_LR_PF_lr,européennes,2019,RPR / UMP / LR,LR,profession de foi,lr,2,5478,oui,pdf/EUR2019/EUR2019_LR_PF_lr.pdf,txt/EUR2019/EUR2019_LR_PF_lr.txt
+EUR2019_LR_PROG,européennes,2019,RPR / UMP / LR,LR,programme,,33,40436,oui,pdf/EUR2019/EUR2019_LR_PROG.pdf,txt/EUR2019/EUR2019_LR_PROG.txt
+EUR2019_PCF_PF_pcf,européennes,2019,PCF,PCF,profession de foi,pcf,2,4029,oui,pdf/EUR2019/EUR2019_PCF_PF_pcf.pdf,txt/EUR2019/EUR2019_PCF_PF_pcf.txt
+EUR2019_PCF_PROG,européennes,2019,PCF,PCF,programme,,32,86289,oui,pdf/EUR2019/EUR2019_PCF_PROG.pdf,txt/EUR2019/EUR2019_PCF_PROG.txt
+EUR2019_PS_PF_generation-s,européennes,2019,PS,PS,profession de foi,generation s,2,2956,oui,pdf/EUR2019/EUR2019_PS_PF_generation-s.pdf,txt/EUR2019/EUR2019_PS_PF_generation-s.txt
+EUR2019_PS_PF_ps-place-publique,européennes,2019,PS,PS,profession de foi,ps place publique,2,6319,oui,pdf/EUR2019/EUR2019_PS_PF_ps-place-publique.pdf,txt/EUR2019/EUR2019_PS_PF_ps-place-publique.txt
+EUR2019_PS_PROG,européennes,2019,PS,PS,programme,,36,49903,oui,pdf/EUR2019/EUR2019_PS_PROG.pdf,txt/EUR2019/EUR2019_PS_PROG.txt
+EUR2019_RN_MANIF,européennes,2019,FN / RN,RN,manifeste,,76,168113,oui,pdf/EUR2019/EUR2019_RN_MANIF.pdf,txt/EUR2019/EUR2019_RN_MANIF.txt
+EUR2019_RN_PF_rn,européennes,2019,FN / RN,RN,profession de foi,rn,2,3890,ocr,pdf/EUR2019/EUR2019_RN_PF_rn.pdf,txt/EUR2019/EUR2019_RN_PF_rn.txt
+EUR2019_RN_PROG,européennes,2019,FN / RN,RN,programme,,20,30609,oui,pdf/EUR2019/EUR2019_RN_PROG.pdf,txt/EUR2019/EUR2019_RN_PROG.txt
+EUR2019_SOUV_PF_debout-la-france,européennes,2019,Souverainistes,SOUV,profession de foi,debout la france,2,6752,oui,pdf/EUR2019/EUR2019_SOUV_PF_debout-la-france.pdf,txt/EUR2019/EUR2019_SOUV_PF_debout-la-france.txt
+EUR2019_SOUV_PF_les-patriotes,européennes,2019,Souverainistes,SOUV,profession de foi,les patriotes,2,2544,oui,pdf/EUR2019/EUR2019_SOUV_PF_les-patriotes.pdf,txt/EUR2019/EUR2019_SOUV_PF_les-patriotes.txt
+HORS2021_LR_CONV_deputes-ecologie-positive,hors élection,2021,RPR / UMP / LR,LR,convention / document thématique,deputes ecologie positive,32,37893,oui,pdf/HORS/HORS2021_LR_CONV_deputes-ecologie-positive.pdf,txt/HORS/HORS2021_LR_CONV_deputes-ecologie-positive.txt
+HORS2021_RN_AUTRE_contre-referendum-ecologie,hors élection,2021,FN / RN,RN,autre,contre referendum ecologie,28,41406,oui,pdf/HORS/HORS2021_RN_AUTRE_contre-referendum-ecologie.pdf,txt/HORS/HORS2021_RN_AUTRE_contre-referendum-ecologie.txt
+LEG2022_CENTRE_AUTRE_dossier-presse,législatives,2022,UDF / MoDem / Renaissance,CENTRE,autre,dossier presse,22,30152,oui,pdf/LEG2022/LEG2022_CENTRE_AUTRE_dossier-presse.pdf,txt/LEG2022/LEG2022_CENTRE_AUTRE_dossier-presse.txt
+LEG2022_LFI_PLAT_nupes-edition-pcf,législatives,2022,Front de gauche / LFI,LFI,plateforme,nupes edition pcf,29,134364,oui,pdf/LEG2022/LEG2022_LFI_PLAT_nupes-edition-pcf.pdf,txt/LEG2022/LEG2022_LFI_PLAT_nupes-edition-pcf.txt
+PRE2022_AUTRES_PF_T1_dupont-aignan,présidentielle,2022,Autres,AUTRES,profession de foi,T1_dupont aignan,2,7303,oui,pdf/PRE2022/PRE2022_AUTRES_PF_T1_dupont-aignan.pdf,txt/PRE2022/PRE2022_AUTRES_PF_T1_dupont-aignan.txt
+PRE2022_AUTRES_PF_T1_lassalle,présidentielle,2022,Autres,AUTRES,profession de foi,T1_lassalle,2,8515,oui,pdf/PRE2022/PRE2022_AUTRES_PF_T1_lassalle.pdf,txt/PRE2022/PRE2022_AUTRES_PF_T1_lassalle.txt
+PRE2022_AUTRES_PROG_dupont-aignan-complet,présidentielle,2022,Autres,AUTRES,programme,dupont aignan complet,209,557987,oui,pdf/PRE2022/PRE2022_AUTRES_PROG_dupont-aignan-complet.pdf,txt/PRE2022/PRE2022_AUTRES_PROG_dupont-aignan-complet.txt
+PRE2022_AUTRES_PROG_dupont-aignan-court,présidentielle,2022,Autres,AUTRES,programme,dupont aignan court,19,41062,oui,pdf/PRE2022/PRE2022_AUTRES_PROG_dupont-aignan-court.pdf,txt/PRE2022/PRE2022_AUTRES_PROG_dupont-aignan-court.txt
+PRE2022_AUTRES_PROG_lassalle,présidentielle,2022,Autres,AUTRES,programme,lassalle,12,33604,oui,pdf/PRE2022/PRE2022_AUTRES_PROG_lassalle.pdf,txt/PRE2022/PRE2022_AUTRES_PROG_lassalle.txt
+PRE2022_CENTRE_PF_T1_macron,présidentielle,2022,UDF / MoDem / Renaissance,CENTRE,profession de foi,T1_macron,3,8921,oui,pdf/PRE2022/PRE2022_CENTRE_PF_T1_macron.pdf,txt/PRE2022/PRE2022_CENTRE_PF_T1_macron.txt
+PRE2022_CENTRE_PF_T2_macron,présidentielle,2022,UDF / MoDem / Renaissance,CENTRE,profession de foi,T2_macron,3,6182,oui,pdf/PRE2022/PRE2022_CENTRE_PF_T2_macron.pdf,txt/PRE2022/PRE2022_CENTRE_PF_T2_macron.txt
+PRE2022_CENTRE_PROG,présidentielle,2022,UDF / MoDem / Renaissance,CENTRE,programme,,13,42303,oui,pdf/PRE2022/PRE2022_CENTRE_PROG.pdf,txt/PRE2022/PRE2022_CENTRE_PROG.txt
+PRE2022_ECO_PF_T1_jadot,présidentielle,2022,Verts / EELV / Écologistes,ECO,profession de foi,T1_jadot,4,6869,oui,pdf/PRE2022/PRE2022_ECO_PF_T1_jadot.pdf,txt/PRE2022/PRE2022_ECO_PF_T1_jadot.txt
+PRE2022_ECO_PROG,présidentielle,2022,Verts / EELV / Écologistes,ECO,programme,,39,92954,oui,pdf/PRE2022/PRE2022_ECO_PROG.pdf,txt/PRE2022/PRE2022_ECO_PROG.txt
+PRE2022_ECO_PROG_complet,présidentielle,2022,Verts / EELV / Écologistes,ECO,programme,complet,89,241604,oui,pdf/PRE2022/PRE2022_ECO_PROG_complet.pdf,txt/PRE2022/PRE2022_ECO_PROG_complet.txt
+PRE2022_EXG_PF_T1_arthaud,présidentielle,2022,Extrême gauche,EXG,profession de foi,T1_arthaud,4,9861,oui,pdf/PRE2022/PRE2022_EXG_PF_T1_arthaud.pdf,txt/PRE2022/PRE2022_EXG_PF_T1_arthaud.txt
+PRE2022_EXG_PF_T1_poutou,présidentielle,2022,Extrême gauche,EXG,profession de foi,T1_poutou,4,9013,oui,pdf/PRE2022/PRE2022_EXG_PF_T1_poutou.pdf,txt/PRE2022/PRE2022_EXG_PF_T1_poutou.txt
+PRE2022_EXG_PROG_arthaud,présidentielle,2022,Extrême gauche,EXG,programme,arthaud,36,43928,oui,pdf/PRE2022/PRE2022_EXG_PROG_arthaud.pdf,txt/PRE2022/PRE2022_EXG_PROG_arthaud.txt
+PRE2022_EXG_PROG_poutou,présidentielle,2022,Extrême gauche,EXG,programme,poutou,32,55536,oui,pdf/PRE2022/PRE2022_EXG_PROG_poutou.pdf,txt/PRE2022/PRE2022_EXG_PROG_poutou.txt
+PRE2022_LFI_PF_T1_melenchon,présidentielle,2022,Front de gauche / LFI,LFI,profession de foi,T1_melenchon,4,9097,oui,pdf/PRE2022/PRE2022_LFI_PF_T1_melenchon.pdf,txt/PRE2022/PRE2022_LFI_PF_T1_melenchon.txt
+PRE2022_LFI_PROG_ed2020,présidentielle,2022,Front de gauche / LFI,LFI,programme,ed2020,63,238153,oui,pdf/PRE2022/PRE2022_LFI_PROG_ed2020.pdf,txt/PRE2022/PRE2022_LFI_PROG_ed2020.txt
+PRE2022_LFI_PROG_seuil2021,présidentielle,2022,Front de gauche / LFI,LFI,programme,seuil2021,153,179974,oui,pdf/PRE2022/PRE2022_LFI_PROG_seuil2021.pdf,txt/PRE2022/PRE2022_LFI_PROG_seuil2021.txt
+PRE2022_LR_PF_T1_pecresse,présidentielle,2022,RPR / UMP / LR,LR,profession de foi,T1_pecresse,4,9604,oui,pdf/PRE2022/PRE2022_LR_PF_T1_pecresse.pdf,txt/PRE2022/PRE2022_LR_PF_T1_pecresse.txt
+PRE2022_LR_PROG,présidentielle,2022,RPR / UMP / LR,LR,programme,,16,34108,oui,pdf/PRE2022/PRE2022_LR_PROG.pdf,txt/PRE2022/PRE2022_LR_PROG.txt
+PRE2022_LR_PROJ_notre-projet-pour-la-france,présidentielle,2022,RPR / UMP / LR,LR,projet,notre projet pour la france,39,87551,oui,pdf/PRE2022/PRE2022_LR_PROJ_notre-projet-pour-la-france.pdf,txt/PRE2022/PRE2022_LR_PROJ_notre-projet-pour-la-france.txt
+PRE2022_PCF_PF_T1_roussel,présidentielle,2022,PCF,PCF,profession de foi,T1_roussel,3,7690,oui,pdf/PRE2022/PRE2022_PCF_PF_T1_roussel.pdf,txt/PRE2022/PRE2022_PCF_PF_T1_roussel.txt
+PRE2022_PCF_PROG,présidentielle,2022,PCF,PCF,programme,,67,185767,oui,pdf/PRE2022/PRE2022_PCF_PROG.pdf,txt/PRE2022/PRE2022_PCF_PROG.txt
+PRE2022_PS_PF_T1_hidalgo,présidentielle,2022,PS,PS,profession de foi,T1_hidalgo,4,12602,oui,pdf/PRE2022/PRE2022_PS_PF_T1_hidalgo.pdf,txt/PRE2022/PRE2022_PS_PF_T1_hidalgo.txt
+PRE2022_PS_PROG,présidentielle,2022,PS,PS,programme,,44,99856,oui,pdf/PRE2022/PRE2022_PS_PROG.pdf,txt/PRE2022/PRE2022_PS_PROG.txt
+PRE2022_PS_PROJ,présidentielle,2022,PS,PS,projet,,98,223985,oui,pdf/PRE2022/PRE2022_PS_PROJ.pdf,txt/PRE2022/PRE2022_PS_PROJ.txt
+PRE2022_REC_PF_T1_zemmour,présidentielle,2022,Reconquête,REC,profession de foi,T1_zemmour,4,10843,oui,pdf/PRE2022/PRE2022_REC_PF_T1_zemmour.pdf,txt/PRE2022/PRE2022_REC_PF_T1_zemmour.txt
+PRE2022_REC_PROG,présidentielle,2022,Reconquête,REC,programme,,73,165284,oui,pdf/PRE2022/PRE2022_REC_PROG.pdf,txt/PRE2022/PRE2022_REC_PROG.txt
+PRE2022_RN_PF_T1_le-pen,présidentielle,2022,FN / RN,RN,profession de foi,T1_le pen,3,6364,oui,pdf/PRE2022/PRE2022_RN_PF_T1_le-pen.pdf,txt/PRE2022/PRE2022_RN_PF_T1_le-pen.txt
+PRE2022_RN_PF_T2_le-pen,présidentielle,2022,FN / RN,RN,profession de foi,T2_le pen,3,6523,oui,pdf/PRE2022/PRE2022_RN_PF_T2_le-pen.pdf,txt/PRE2022/PRE2022_RN_PF_T2_le-pen.txt
+PRE2022_RN_PLAN,présidentielle,2022,FN / RN,RN,plan,,31,54704,oui,pdf/PRE2022/PRE2022_RN_PLAN.pdf,txt/PRE2022/PRE2022_RN_PLAN.txt
+PRE2022_RN_PROG,présidentielle,2022,FN / RN,RN,programme,,36,82477,oui,pdf/PRE2022/PRE2022_RN_PROG.pdf,txt/PRE2022/PRE2022_RN_PROG.txt
+EUR2024_AUTRES_PF_alliance-rurale,européennes,2024,Autres,AUTRES,profession de foi,alliance rurale,2,5930,oui,pdf/EUR2024/EUR2024_AUTRES_PF_alliance-rurale.pdf,txt/EUR2024/EUR2024_AUTRES_PF_alliance-rurale.txt
+EUR2024_AUTRES_PF_changer-l-europe,européennes,2024,Autres,AUTRES,profession de foi,changer l europe,2,3957,oui,pdf/EUR2024/EUR2024_AUTRES_PF_changer-l-europe.pdf,txt/EUR2024/EUR2024_AUTRES_PF_changer-l-europe.txt
+EUR2024_AUTRES_PF_decidons-nous-memes,européennes,2024,Autres,AUTRES,profession de foi,decidons nous memes,1,1368,ocr,pdf/EUR2024/EUR2024_AUTRES_PF_decidons-nous-memes.pdf,txt/EUR2024/EUR2024_AUTRES_PF_decidons-nous-memes.txt
+EUR2024_AUTRES_PF_defendre-les-enfants,européennes,2024,Autres,AUTRES,profession de foi,defendre les enfants,2,2490,oui,pdf/EUR2024/EUR2024_AUTRES_PF_defendre-les-enfants.pdf,txt/EUR2024/EUR2024_AUTRES_PF_defendre-les-enfants.txt
+EUR2024_AUTRES_PF_democratie-representative,européennes,2024,Autres,AUTRES,profession de foi,democratie representative,2,5121,oui,pdf/EUR2024/EUR2024_AUTRES_PF_democratie-representative.pdf,txt/EUR2024/EUR2024_AUTRES_PF_democratie-representative.txt
+EUR2024_AUTRES_PF_ecologie-au-centre,européennes,2024,Autres,AUTRES,profession de foi,ecologie au centre,2,8554,oui,pdf/EUR2024/EUR2024_AUTRES_PF_ecologie-au-centre.pdf,txt/EUR2024/EUR2024_AUTRES_PF_ecologie-au-centre.txt
+EUR2024_AUTRES_PF_ecologie-positive,européennes,2024,Autres,AUTRES,profession de foi,ecologie positive,2,7121,oui,pdf/EUR2024/EUR2024_AUTRES_PF_ecologie-positive.pdf,txt/EUR2024/EUR2024_AUTRES_PF_ecologie-positive.txt
+EUR2024_AUTRES_PF_equinoxe,européennes,2024,Autres,AUTRES,profession de foi,equinoxe,2,4019,oui,pdf/EUR2024/EUR2024_AUTRES_PF_equinoxe.pdf,txt/EUR2024/EUR2024_AUTRES_PF_equinoxe.txt
+EUR2024_AUTRES_PF_esperanto-langue-commune,européennes,2024,Autres,AUTRES,profession de foi,esperanto langue commune,2,3389,oui,pdf/EUR2024/EUR2024_AUTRES_PF_esperanto-langue-commune.pdf,txt/EUR2024/EUR2024_AUTRES_PF_esperanto-langue-commune.txt
+EUR2024_AUTRES_PF_l-europe-ca-suffit,européennes,2024,Autres,AUTRES,profession de foi,l europe ca suffit,2,3760,oui,pdf/EUR2024/EUR2024_AUTRES_PF_l-europe-ca-suffit.pdf,txt/EUR2024/EUR2024_AUTRES_PF_l-europe-ca-suffit.txt
+EUR2024_AUTRES_PF_la-ruche-citoyenne,européennes,2024,Autres,AUTRES,profession de foi,la ruche citoyenne,2,3666,oui,pdf/EUR2024/EUR2024_AUTRES_PF_la-ruche-citoyenne.pdf,txt/EUR2024/EUR2024_AUTRES_PF_la-ruche-citoyenne.txt
+EUR2024_AUTRES_PF_liberte-democratique-francai,européennes,2024,Autres,AUTRES,profession de foi,liberte democratique francai,1,2045,oui,pdf/EUR2024/EUR2024_AUTRES_PF_liberte-democratique-francai.pdf,txt/EUR2024/EUR2024_AUTRES_PF_liberte-democratique-francai.txt
+EUR2024_AUTRES_PF_liste-citoyenne,européennes,2024,Autres,AUTRES,profession de foi,liste citoyenne,2,8951,oui,pdf/EUR2024/EUR2024_AUTRES_PF_liste-citoyenne.pdf,txt/EUR2024/EUR2024_AUTRES_PF_liste-citoyenne.txt
+EUR2024_AUTRES_PF_lun,européennes,2024,Autres,AUTRES,profession de foi,lun,1,1168,oui,pdf/EUR2024/EUR2024_AUTRES_PF_lun.pdf,txt/EUR2024/EUR2024_AUTRES_PF_lun.txt
+EUR2024_AUTRES_PF_non-prenons-nous-en-mains,européennes,2024,Autres,AUTRES,profession de foi,non prenons nous en mains,2,5679,oui,pdf/EUR2024/EUR2024_AUTRES_PF_non-prenons-nous-en-mains.pdf,txt/EUR2024/EUR2024_AUTRES_PF_non-prenons-nous-en-mains.txt
+EUR2024_AUTRES_PF_nous-le-peuple,européennes,2024,Autres,AUTRES,profession de foi,nous le peuple,2,4767,oui,pdf/EUR2024/EUR2024_AUTRES_PF_nous-le-peuple.pdf,txt/EUR2024/EUR2024_AUTRES_PF_nous-le-peuple.txt
+EUR2024_AUTRES_PF_pace,européennes,2024,Autres,AUTRES,profession de foi,pace,2,4114,oui,pdf/EUR2024/EUR2024_AUTRES_PF_pace.pdf,txt/EUR2024/EUR2024_AUTRES_PF_pace.txt
+EUR2024_AUTRES_PF_paix-et-decroissance,européennes,2024,Autres,AUTRES,profession de foi,paix et decroissance,2,8554,oui,pdf/EUR2024/EUR2024_AUTRES_PF_paix-et-decroissance.pdf,txt/EUR2024/EUR2024_AUTRES_PF_paix-et-decroissance.txt
+EUR2024_AUTRES_PF_parti-animaliste,européennes,2024,Autres,AUTRES,profession de foi,parti animaliste,2,3895,oui,pdf/EUR2024/EUR2024_AUTRES_PF_parti-animaliste.pdf,txt/EUR2024/EUR2024_AUTRES_PF_parti-animaliste.txt
+EUR2024_AUTRES_PF_pour-une-autre-europe,européennes,2024,Autres,AUTRES,profession de foi,pour une autre europe,1,1655,oui,pdf/EUR2024/EUR2024_AUTRES_PF_pour-une-autre-europe.pdf,txt/EUR2024/EUR2024_AUTRES_PF_pour-une-autre-europe.txt
+EUR2024_AUTRES_PF_pour-une-humanite-souveraine,européennes,2024,Autres,AUTRES,profession de foi,pour une humanite souveraine,2,3632,oui,pdf/EUR2024/EUR2024_AUTRES_PF_pour-une-humanite-souveraine.pdf,txt/EUR2024/EUR2024_AUTRES_PF_pour-une-humanite-souveraine.txt
+EUR2024_AUTRES_PROG_pace,européennes,2024,Autres,AUTRES,programme,pace,21,68966,oui,pdf/EUR2024/EUR2024_AUTRES_PROG_pace.pdf,txt/EUR2024/EUR2024_AUTRES_PROG_pace.txt
+EUR2024_AUTRES_PROG_parti-animaliste,européennes,2024,Autres,AUTRES,programme,parti animaliste,42,73280,oui,pdf/EUR2024/EUR2024_AUTRES_PROG_parti-animaliste.pdf,txt/EUR2024/EUR2024_AUTRES_PROG_parti-animaliste.txt
+EUR2024_AUTRES_PROG_udmf,européennes,2024,Autres,AUTRES,programme,udmf,26,43269,oui,pdf/EUR2024/EUR2024_AUTRES_PROG_udmf.pdf,txt/EUR2024/EUR2024_AUTRES_PROG_udmf.txt
+EUR2024_AUTRES_PROG_volt,européennes,2024,Autres,AUTRES,programme,volt,10,18123,oui,pdf/EUR2024/EUR2024_AUTRES_PROG_volt.pdf,txt/EUR2024/EUR2024_AUTRES_PROG_volt.txt
+EUR2024_AUTRES_PROG_volt-moonshot,européennes,2024,Autres,AUTRES,programme,volt moonshot,104,251901,oui,pdf/EUR2024/EUR2024_AUTRES_PROG_volt-moonshot.pdf,txt/EUR2024/EUR2024_AUTRES_PROG_volt-moonshot.txt
+EUR2024_CENTRE_PF_renaissance,européennes,2024,UDF / MoDem / Renaissance,CENTRE,profession de foi,renaissance,2,4139,oui,pdf/EUR2024/EUR2024_CENTRE_PF_renaissance.pdf,txt/EUR2024/EUR2024_CENTRE_PF_renaissance.txt
+EUR2024_CENTRE_PROG,européennes,2024,UDF / MoDem / Renaissance,CENTRE,programme,,9,19897,oui,pdf/EUR2024/EUR2024_CENTRE_PROG.pdf,txt/EUR2024/EUR2024_CENTRE_PROG.txt
+EUR2024_ECO_PF_les-ecologistes,européennes,2024,Verts / EELV / Écologistes,ECO,profession de foi,les ecologistes,2,6775,oui,pdf/EUR2024/EUR2024_ECO_PF_les-ecologistes.pdf,txt/EUR2024/EUR2024_ECO_PF_les-ecologistes.txt
+EUR2024_ECO_PROG_court,européennes,2024,Verts / EELV / Écologistes,ECO,programme,court,29,69981,oui,pdf/EUR2024/EUR2024_ECO_PROG_court.pdf,txt/EUR2024/EUR2024_ECO_PROG_court.txt
+EUR2024_ECO_PROG_socle,européennes,2024,Verts / EELV / Écologistes,ECO,programme,socle,171,325578,oui,pdf/EUR2024/EUR2024_ECO_PROG_socle.pdf,txt/EUR2024/EUR2024_ECO_PROG_socle.txt
+EUR2024_EXG_PF_anc,européennes,2024,Extrême gauche,EXG,profession de foi,anc,2,5499,oui,pdf/EUR2024/EUR2024_EXG_PF_anc.pdf,txt/EUR2024/EUR2024_EXG_PF_anc.txt
+EUR2024_EXG_PF_lutte-ouvriere,européennes,2024,Extrême gauche,EXG,profession de foi,lutte ouvriere,2,5563,oui,pdf/EUR2024/EUR2024_EXG_PF_lutte-ouvriere.pdf,txt/EUR2024/EUR2024_EXG_PF_lutte-ouvriere.txt
+EUR2024_EXG_PF_npa-revolutionnaires,européennes,2024,Extrême gauche,EXG,profession de foi,npa revolutionnaires,2,7458,oui,pdf/EUR2024/EUR2024_EXG_PF_npa-revolutionnaires.pdf,txt/EUR2024/EUR2024_EXG_PF_npa-revolutionnaires.txt
+EUR2024_EXG_PF_parti-des-travailleurs,européennes,2024,Extrême gauche,EXG,profession de foi,parti des travailleurs,2,6276,oui,pdf/EUR2024/EUR2024_EXG_PF_parti-des-travailleurs.pdf,txt/EUR2024/EUR2024_EXG_PF_parti-des-travailleurs.txt
+EUR2024_EXG_PF_parti-revolutionnaire-commun,européennes,2024,Extrême gauche,EXG,profession de foi,parti revolutionnaire commun,2,11926,oui,pdf/EUR2024/EUR2024_EXG_PF_parti-revolutionnaire-commun.pdf,txt/EUR2024/EUR2024_EXG_PF_parti-revolutionnaire-commun.txt
+EUR2024_LFI_PF_lfi,européennes,2024,Front de gauche / LFI,LFI,profession de foi,lfi,2,5019,oui,pdf/EUR2024/EUR2024_LFI_PF_lfi.pdf,txt/EUR2024/EUR2024_LFI_PF_lfi.txt
+EUR2024_LFI_PROG,européennes,2024,Front de gauche / LFI,LFI,programme,,105,135900,oui,pdf/EUR2024/EUR2024_LFI_PROG.pdf,txt/EUR2024/EUR2024_LFI_PROG.txt
+EUR2024_LR_PF_lr,européennes,2024,RPR / UMP / LR,LR,profession de foi,lr,2,6630,oui,pdf/EUR2024/EUR2024_LR_PF_lr.pdf,txt/EUR2024/EUR2024_LR_PF_lr.txt
+EUR2024_LR_PROG,européennes,2024,RPR / UMP / LR,LR,programme,,58,118704,oui,pdf/EUR2024/EUR2024_LR_PROG.pdf,txt/EUR2024/EUR2024_LR_PROG.txt
+EUR2024_PCF_PF_gauche-unie,européennes,2024,PCF,PCF,profession de foi,gauche unie,2,3721,oui,pdf/EUR2024/EUR2024_PCF_PF_gauche-unie.pdf,txt/EUR2024/EUR2024_PCF_PF_gauche-unie.txt
+EUR2024_PCF_PROG,européennes,2024,PCF,PCF,programme,,33,154054,oui,pdf/EUR2024/EUR2024_PCF_PROG.pdf,txt/EUR2024/EUR2024_PCF_PROG.txt
+EUR2024_PS_PF_prg,européennes,2024,PS,PS,profession de foi,prg,2,5500,oui,pdf/EUR2024/EUR2024_PS_PF_prg.pdf,txt/EUR2024/EUR2024_PS_PF_prg.txt
+EUR2024_PS_PF_ps-place-publique,européennes,2024,PS,PS,profession de foi,ps place publique,2,4659,oui,pdf/EUR2024/EUR2024_PS_PF_ps-place-publique.pdf,txt/EUR2024/EUR2024_PS_PF_ps-place-publique.txt
+EUR2024_PS_PROG,européennes,2024,PS,PS,programme,,44,111144,oui,pdf/EUR2024/EUR2024_PS_PROG.pdf,txt/EUR2024/EUR2024_PS_PROG.txt
+EUR2024_REC_PF_reconquete,européennes,2024,Reconquête,REC,profession de foi,reconquete,2,6953,oui,pdf/EUR2024/EUR2024_REC_PF_reconquete.pdf,txt/EUR2024/EUR2024_REC_PF_reconquete.txt
+EUR2024_REC_PROG,européennes,2024,Reconquête,REC,programme,,18,44504,oui,pdf/EUR2024/EUR2024_REC_PROG.pdf,txt/EUR2024/EUR2024_REC_PROG.txt
+EUR2024_RN_PF_rn,européennes,2024,FN / RN,RN,profession de foi,rn,2,3179,oui,pdf/EUR2024/EUR2024_RN_PF_rn.pdf,txt/EUR2024/EUR2024_RN_PF_rn.txt
+EUR2024_RN_PROG,européennes,2024,FN / RN,RN,programme,,10,35770,oui,pdf/EUR2024/EUR2024_RN_PROG.pdf,txt/EUR2024/EUR2024_RN_PROG.txt
+HORS2024_PS_nfp-budget-2025-dp,hors élection,2024,PS,PS,,nfp budget 2025 dp,12,15270,oui,pdf/HORS/HORS2024_PS_nfp-budget-2025-dp.pdf,txt/HORS/HORS2024_PS_nfp-budget-2025-dp.txt
+LEG2024_CENTRE_PROG,législatives,2024,UDF / MoDem / Renaissance,CENTRE,programme,,12,17715,oui,pdf/LEG2024/LEG2024_CENTRE_PROG.pdf,txt/LEG2024/LEG2024_CENTRE_PROG.txt
+LEG2024_LFI_PLAT,législatives,2024,Front de gauche / LFI,LFI,plateforme,,24,35910,oui,pdf/LEG2024/LEG2024_LFI_PLAT.pdf,txt/LEG2024/LEG2024_LFI_PLAT.txt
+LEG2024_RN_PROG,législatives,2024,FN / RN,RN,programme,,12,25121,oui,pdf/LEG2024/LEG2024_RN_PROG.pdf,txt/LEG2024/LEG2024_RN_PROG.txt
+PRE2027_ECO_PROG,présidentielle,2027,Verts / EELV / Écologistes,ECO,programme,,208,417638,oui,pdf/PRE2027/PRE2027_ECO_PROG.pdf,txt/PRE2027/PRE2027_ECO_PROG.txt
+PRE2027_PS_LIVRET,présidentielle,2027,PS,PS,livret,,24,28914,oui,pdf/PRE2027/PRE2027_PS_LIVRET.pdf,txt/PRE2027/PRE2027_PS_LIVRET.txt

@@ -2,26 +2,54 @@
 
 This repository compiles the electoral programmes of French political parties for
 presidential, legislative and European elections, in PDF and plain-text form, and
-splits them into sentences for text analysis. A version of the sentences is classified
+splits them into sentences for text analysis. A version of the 2017–2024 sentences is classified
 into Comparative Agendas Project (CAP) policy issues.
 
 ## Repository structure
 
 ```
-raw_data/
-  PRELEG/<year>/      Presidential and legislative elections: 2012, 2017, 2022, 2024
-  EUR/<year>/         European elections: 2019, 2024
-data/
-  manifestos/         Sentence-level files, one per election, plus a combined file
-  manifestos-cap/     Combined sentences with CAP issue predictions
+index.csv             One row per document: election, year, party, document type, pages, file paths
+pdf/<ELECTION>/       Original documents (PDF), 1965–2027
+txt/<ELECTION>/       Text extracted from each PDF (same file name, .txt)
+data/manifestos/      Sentence-level files, 2017–2024, one per election plus a combined file
+data/manifestos-cap/  Combined sentences with CAP issue predictions
 ```
 
-### Raw documents (`raw_data/`)
+### Documents (`pdf/`, `txt/`, `index.csv`)
 
-Each election folder contains the original documents (`pdf/`) and their extracted text
-(`txt/`). `MAN` files are party manifestos; `PF` files are candidates' *professions de
-foi* (election addresses). Only manifestos are used in the sentence files; the 2012
-documents are included as raw files but not yet in the sentence files.
+The collection covers presidential (`PRE`), legislative (`LEG`) and European (`EUR`)
+elections from 1965 to 2027, plus a few documents published outside elections (`HORS`)
+and one primary (`PRIM2017`). File names follow one pattern:
+
+```
+<ELECTION><YEAR>_<PARTY>_<TYPE>[_<detail>].pdf      e.g. PRE2022_RN_PROG.pdf, EUR2024_ECO_PF_les-ecologistes.pdf
+```
+
+| Code | Party family |
+|---|---|
+| `RN` | Front national / Rassemblement national |
+| `LR` | RPR / UMP / Les Républicains |
+| `CENTRE` | UDF / MoDem / En Marche / Renaissance / Ensemble |
+| `PS` | Parti socialiste |
+| `PCF` | Parti communiste français |
+| `LFI` | Front de gauche / La France insoumise |
+| `ECO` | Les Verts / EELV / Les Écologistes |
+| `REC` | Reconquête |
+| `EXG`, `SOUV`, `AUTRES` | Far left, sovereigntists, other lists |
+
+| Type | Document |
+|---|---|
+| `PROG`, `PROJ` | Manifesto or party project |
+| `PF` | *Profession de foi*: the official election address sent to every voter (`T1`/`T2` = first/second round) |
+| `TRACT`, `MANIF`, `PLAT`, `CONV`, `LIVRET`… | Leaflets, manifestos, platforms, thematic convention documents, booklets |
+
+`index.csv` lists every document with its election, year, party family, type, number of
+pages and paths to the PDF and text files. The column `text_layer` says where the text comes from: `oui` = PDF text layer;
+`ocr` = scanned document, text obtained by OCR; `faible` = scanned document without OCR,
+whose `.txt` file is empty or partial.
+
+Text files are extracted directly from the PDF text layer, without correction: expect
+hyphenation, headers, page numbers and occasional layout noise.
 
 ## Sentence files (`data/manifestos/`)
 
@@ -72,6 +100,6 @@ than sentence by sentence.
 
 ## How the data were produced
 
-For each election, the manifesto text files in `raw_data/` were combined with election,
+For each election, the manifesto text files (formerly in `raw_data/`) were combined with election,
 year and party information, split into sentences with `tidytext::unnest_tokens(token =
 "sentences")` in R, and numbered within each document.
